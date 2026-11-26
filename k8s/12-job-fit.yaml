@@ -1,0 +1,40 @@
+# Шаг 1в. Тот же расчёт с пределом, подобранным по измеренному пику (см. logs/02_measure.txt).
+# Предел 512Mi = максимальный пик 419,1 МиБ из трёх запусков x 1,2 = 502,9 МиБ, округлено вверх до 16 МиБ.
+# Заявки равны пределам — класс QoS Guaranteed.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: skills-fit
+  namespace: hh
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels:
+        app: hh-skills
+    spec:
+      restartPolicy: Never
+      terminationGracePeriodSeconds: 5
+      containers:
+      - name: skills
+        image: hh-skills:1.0
+        imagePullPolicy: Never
+        args: ["--engine-name", "k8s_single", "--workers", "2"]
+        env:
+        - {name: S3_ENDPOINT, value: "http://host.docker.internal:9000"}
+        - {name: S3_ACCESS_KEY, valueFrom: {secretKeyRef: {name: s3-credentials, key: S3_ACCESS_KEY}}}
+        - {name: S3_SECRET_KEY, valueFrom: {secretKeyRef: {name: s3-credentials, key: S3_SECRET_KEY}}}
+        - {name: POD_NAME, valueFrom: {fieldRef: {fieldPath: metadata.name}}}
+        - {name: POD_NAMESPACE, valueFrom: {fieldRef: {fieldPath: metadata.namespace}}}
+        - {name: NODE_NAME, valueFrom: {fieldRef: {fieldPath: spec.nodeName}}}
+        - {name: REQ_CPU_MILLI, valueFrom: {resourceFieldRef: {containerName: skills, resource: requests.cpu, divisor: 1m}}}
+        - {name: REQ_MEM_MIB, valueFrom: {resourceFieldRef: {containerName: skills, resource: requests.memory, divisor: 1Mi}}}
+        - {name: LIM_CPU_MILLI, valueFrom: {resourceFieldRef: {containerName: skills, resource: limits.cpu, divisor: 1m}}}
+        - {name: LIM_MEM_MIB, valueFrom: {resourceFieldRef: {containerName: skills, resource: limits.memory, divisor: 1Mi}}}
+        resources:
+          requests:
+            cpu: "2"
+            memory: 512Mi
+          limits:
+            cpu: "2"
+            memory: 512Mi

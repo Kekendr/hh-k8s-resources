@@ -1,0 +1,46 @@
+# Шаг 2в. Параллельный расчёт по частям: индексированный Job, 8 частей файла, по 4 пода одновременно.
+# Номер части под получает из JOB_COMPLETION_INDEX; данные читает из RustFS в кластере.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: skills-parts
+  namespace: hh
+spec:
+  completions: 8
+  parallelism: 4
+  completionMode: Indexed
+  backoffLimit: 2
+  template:
+    metadata:
+      labels:
+        app: hh-skills
+        run: indexed
+    spec:
+      restartPolicy: Never
+      terminationGracePeriodSeconds: 5
+      containers:
+      - name: skills
+        image: hh-skills:1.0
+        imagePullPolicy: Never
+        command: ["python", "src/k8s_part.py"]
+        env:
+        - {name: S3_ENDPOINT, value: "http://rustfs.hh-storage.svc.cluster.local:9000"}
+        - {name: PARTS, value: "8"}
+        - {name: RUN_ID, value: "indexed"}
+        - {name: S3_ACCESS_KEY, valueFrom: {secretKeyRef: {name: s3-credentials, key: S3_ACCESS_KEY}}}
+        - {name: S3_SECRET_KEY, valueFrom: {secretKeyRef: {name: s3-credentials, key: S3_SECRET_KEY}}}
+        - {name: POD_NAME, valueFrom: {fieldRef: {fieldPath: metadata.name}}}
+        - {name: POD_NAMESPACE, valueFrom: {fieldRef: {fieldPath: metadata.namespace}}}
+        - {name: NODE_NAME, valueFrom: {fieldRef: {fieldPath: spec.nodeName}}}
+        - {name: JOB_UID, valueFrom: {fieldRef: {fieldPath: "metadata.labels['batch.kubernetes.io/controller-uid']"}}}
+        - {name: REQ_CPU_MILLI, valueFrom: {resourceFieldRef: {containerName: skills, resource: requests.cpu, divisor: 1m}}}
+        - {name: REQ_MEM_MIB, valueFrom: {resourceFieldRef: {containerName: skills, resource: requests.memory, divisor: 1Mi}}}
+        - {name: LIM_CPU_MILLI, valueFrom: {resourceFieldRef: {containerName: skills, resource: limits.cpu, divisor: 1m}}}
+        - {name: LIM_MEM_MIB, valueFrom: {resourceFieldRef: {containerName: skills, resource: limits.memory, divisor: 1Mi}}}
+        resources:
+          requests:
+            cpu: "1"
+            memory: 112Mi
+          limits:
+            cpu: "1"
+            memory: 112Mi

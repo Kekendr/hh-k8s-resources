@@ -1,0 +1,17 @@
+# Шаг 3в. Под, который в одиночку больше квоты (6 ядер при квоте 4): API-сервер отклоняет его
+# сразу при создании, до планировщика.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: skills-too-big
+  namespace: hh-quota
+spec:
+  restartPolicy: Never
+  containers:
+  - name: skills
+    image: hh-skills:1.0
+    imagePullPolicy: Never
+    command: ["python", "src/k8s_part.py"]
+    resources:
+      requests: {cpu: "6", memory: 512Mi}
+      limits: {cpu: "6", memory: 512Mi}

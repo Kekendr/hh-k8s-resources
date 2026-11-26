@@ -1,0 +1,43 @@
+# Пространства имён: hh — расчёты, hh-storage — RustFS, hh-quota — проверка квоты.
+# Ключи доступа к RustFS — значения по умолчанию из ДЗ-2, как и на хосте.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: hh
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: hh-storage
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: hh-quota
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: s3-credentials
+  namespace: hh
+stringData:
+  S3_ACCESS_KEY: rustfsadmin
+  S3_SECRET_KEY: rustfsadmin
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: s3-credentials
+  namespace: hh-storage
+stringData:
+  S3_ACCESS_KEY: rustfsadmin
+  S3_SECRET_KEY: rustfsadmin
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: s3-credentials
+  namespace: hh-quota
+stringData:
+  S3_ACCESS_KEY: rustfsadmin
+  S3_SECRET_KEY: rustfsadmin

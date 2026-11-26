@@ -1,0 +1,117 @@
+Сценарий preempt | 2026-11-26 17:01:38 | журнал logs/07_preempt.txt
+
+> kubectl apply -f k8s/40-priorityclasses.yaml
+priorityclass.scheduling.k8s.io/hh-low created
+priorityclass.scheduling.k8s.io/hh-high created
+
+> kubectl get priorityclass
+NAME                      VALUE        GLOBAL-DEFAULT   AGE     PREEMPTIONPOLICY
+hh-high                   100000       false            0s      PreemptLowerPriority
+hh-low                    1000         false            0s      PreemptLowerPriority
+hh-storage                1000000      false            3m30s   PreemptLowerPriority
+system-cluster-critical   2000000000   false            66m     PreemptLowerPriority
+system-node-critical      2000001000   false            66m     PreemptLowerPriority
+
+Узел docker-desktop: allocatable cpu=12, memory=16159500Ki; уже заявлено подами: 1850m; свободно: 10150m
+
+> kubectl apply -f k8s/41-job-low.yaml
+job.batch/skills-low created
+
+[наблюдение за подами: namespace hh, Job skills-low, skills-high]
+  [+   1.3 с] skills-low-0-w9tgh             Pending     ContainerCreating
+  [+   1.3 с] skills-low-1-cnphb             Pending     ContainerCreating
+  [+   1.3 с] skills-low-2-hhxn7             Pending     ContainerCreating
+  [+   5.7 с] skills-low-2-hhxn7             Running     
+  [+  10.3 с] три пода hh-low заняли по 3 ядра и считают части — запускаю срочный расчёт hh-high
+
+> kubectl apply -f k8s/42-job-high.yaml
+job.batch/skills-high created
+  [+  11.3 с] skills-low-0-w9tgh             Terminating PreemptionByScheduler: default-scheduler: preempting to accommodate a higher priority pod
+  [+  11.3 с] skills-low-1-cnphb             Terminating PreemptionByScheduler: default-scheduler: preempting to accommodate a higher priority pod
+  [+  11.3 с] skills-low-2-hhxn7             Terminating PreemptionByScheduler: default-scheduler: preempting to accommodate a higher priority pod
+  [+  11.3 с] skills-high-0-vz2tf            Pending     ContainerCreating
+  [+  11.3 с] skills-high-1-728h2            Pending     ContainerCreating
+  [+  11.3 с] skills-high-2-g4gjk            Pending     ContainerCreating
+  [+  12.1 с] skills-low-1-lvgz7             Pending     Unschedulable: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 Insufficient cpu.
+  [+  12.1 с] skills-low-3-qqdt7             Pending     Unschedulable: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 Insufficient cpu.
+  [+  12.2 с] skills-low-1-cnphb             удалён
+  [+  12.2 с] skills-low-0-w9tgh             удалён
+  [+  12.2 с] skills-low-2-hhxn7             удалён
+  [+  13.1 с] skills-high-0-vz2tf            Running     
+  [+  13.1 с] skills-high-1-728h2            Running     
+  [+  13.1 с] skills-high-2-g4gjk            Running     
+  [+  25.5 с] skills-high-0-vz2tf            Running     Completed, код 0
+  [+  25.5 с] skills-high-2-g4gjk            Running     Completed, код 0
+  [+  26.4 с] skills-high-1-728h2            Running     Completed, код 0
+  [+  27.3 с] skills-high-0-vz2tf            Succeeded   Completed, код 0
+  [+  27.3 с] skills-high-2-g4gjk            Succeeded   Completed, код 0
+  [+  27.3 с] skills-low-1-lvgz7             Pending     ContainerCreating
+  [+  27.3 с] skills-low-3-qqdt7             Pending     ContainerCreating
+  [+  28.8 с] skills-high-1-728h2            Succeeded   Completed, код 0
+  [+  28.8 с] skills-low-1-lvgz7             Running     
+  [+  28.8 с] skills-low-3-qqdt7             Running     
+  [+  32.0 с] Job skills-high: Complete (CompletionsReached); succeeded=3 failed=0
+  [+  37.8 с] skills-low-1-lvgz7             Running     Completed, код 0
+  [+  37.8 с] skills-low-3-qqdt7             Running     Completed, код 0
+  [+  39.6 с] skills-low-1-lvgz7             Succeeded   Completed, код 0
+  [+  39.6 с] skills-low-3-qqdt7             Succeeded   Completed, код 0
+  [+  39.7 с] Job skills-low: Complete (CompletionsReached); succeeded=4 failed=0
+
+[события Kubernetes в namespace hh]
+  [+  10.5 с] Warning FailedScheduling     Pod/skills-high-0-vz2tf: 0/1 nodes are available: 1 Insufficient cpu.
+  [+  10.5 с] Warning FailedScheduling     Pod/skills-high-1-728h2: 0/1 nodes are available: 1 Insufficient cpu.
+  [+  10.6 с] Warning FailedScheduling     Pod/skills-high-2-g4gjk: 0/1 nodes are available: 1 Insufficient cpu.
+  [+  10.6 с] Normal  Preempted            Pod/skills-low-1-cnphb: Preempted by pod eec8eef9-ae21-409f-8bc2-1966a3379685 on node docker-desktop
+  [+  10.6 с] Normal  Preempted            Pod/skills-low-2-hhxn7: Preempted by pod fc31bfa5-e05f-442a-b11d-6107187f5a2a on node docker-desktop
+  [+  10.6 с] Normal  Preempted            Pod/skills-low-0-w9tgh: Preempted by pod fc31bfa5-e05f-442a-b11d-6107187f5a2a on node docker-desktop
+  [+  10.6 с] Normal  Preempted            Pod/skills-low-0-w9tgh: Preempted by pod 17c6b5f9-1dd7-4c4d-9308-dee083a42365 on node docker-desktop
+  [+  10.6 с] Normal  Preempted            Pod/skills-low-1-cnphb: Preempted by pod fc31bfa5-e05f-442a-b11d-6107187f5a2a on node docker-desktop
+  [+  10.6 с] Normal  Preempted            Pod/skills-low-1-cnphb: Preempted by pod 17c6b5f9-1dd7-4c4d-9308-dee083a42365 on node docker-desktop
+  [+  10.9 с] Warning FailedScheduling     Pod/skills-high-0-vz2tf: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: not eligible due to a terminating pod on the nominated node.
+  [+  10.9 с] Warning FailedScheduling     Pod/skills-high-1-728h2: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: not eligible due to a terminating pod on the nominated node.
+  [+  10.9 с] Warning FailedScheduling     Pod/skills-high-2-g4gjk: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: not eligible due to a terminating pod on the nominated node.
+  [+  11.0 с] Warning FailedScheduling     Pod/skills-high-0-vz2tf: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: not eligible due to a terminating pod on the nominated node.
+  [+  11.0 с] Warning FailedScheduling     Pod/skills-high-1-728h2: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: not eligible due to a terminating pod on the nominated node.
+  [+  11.0 с] Warning FailedScheduling     Pod/skills-high-2-g4gjk: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: not eligible due to a terminating pod on the nominated node.
+  [+  11.3 с] Warning FailedScheduling     Pod/skills-low-1-lvgz7: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 Insufficient cpu.
+  [+  11.3 с] Warning FailedScheduling     Pod/skills-low-3-qqdt7: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 Insufficient cpu.
+  [+  26.5 с] Warning FailedScheduling     Pod/skills-low-3-qqdt7: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 Insufficient cpu.
+
+> kubectl get jobs -n hh skills-low skills-high
+NAME          STATUS     COMPLETIONS   DURATION   AGE
+skills-low    Complete   4/4           38s        39s
+skills-high   Complete   3/3           18s        30s
+
+> kubectl get pods -n hh -l 'job-name in (skills-low,skills-high)' -o custom-columns=POD:.metadata.name,PRIORITY:.spec.priority,PHASE:.status.phase,INDEX:.metadata.labels.batch\.kubernetes\.io/job-completion-index
+POD                   PRIORITY   PHASE       INDEX
+skills-high-0-vz2tf   100000     Succeeded   0
+skills-high-1-728h2   100000     Succeeded   1
+skills-high-2-g4gjk   100000     Succeeded   2
+skills-low-1-lvgz7    1000       Succeeded   1
+skills-low-3-qqdt7    1000       Succeeded   3
+
+> kubectl apply -f k8s/43-job-reduce-low-high.yaml
+job.batch/skills-reduce-low created
+job.batch/skills-reduce-high created
+
+[наблюдение за подами: namespace hh, Job skills-reduce-low, skills-reduce-high]
+  [+  42.2 с] skills-reduce-high-s9sgz       Pending     ContainerCreating
+  [+  42.2 с] skills-reduce-low-lvjkv        Pending     ContainerCreating
+  [+  44.0 с] skills-reduce-high-s9sgz       Running     
+  [+  44.0 с] skills-reduce-low-lvjkv        Running     
+  [+  46.6 с] skills-reduce-high-s9sgz       Running     Completed, код 0
+  [+  46.6 с] skills-reduce-low-lvjkv        Running     Completed, код 0
+  [+  47.5 с] skills-reduce-high-s9sgz       Succeeded   Completed, код 0
+  [+  47.5 с] skills-reduce-low-lvjkv        Succeeded   Completed, код 0
+  [+  48.6 с] Job skills-reduce-high: Complete (CompletionsReached); succeeded=1 failed=0
+  [+  48.6 с] Job skills-reduce-low: Complete (CompletionsReached); succeeded=1 failed=0
+  skills-reduce-high-s9sgz       топ-10 и sha256 совпадают с ДЗ-3
+  skills-reduce-low-lvjkv        топ-10 и sha256 совпадают с ДЗ-3
+
+[вытесненные поды hh-low и судьба их частей]
+  skills-low-0-w9tgh       часть 0: последнее замеченное состояние — контейнер завершился: Completed, код 0; часть успел сохранить сам до сигнала
+  skills-low-1-cnphb       часть 1: последнее замеченное состояние — контейнер завершился: Error, код 143; часть пересчитал под skills-low-1-lvgz7
+  skills-low-2-hhxn7       часть 2: последнее замеченное состояние — контейнер завершился: Completed, код 0; часть успел сохранить сам до сигнала
+  всего вытеснено подов: 3; Job skills-low: succeeded=4, failed=0 — вытеснение не засчитано как неудача (podFailurePolicy)
+
+Сценарий завершён за 49.1 с

@@ -1,0 +1,7 @@
+logs/
+outputs/
+k8s/
+report/
+*.md
+.git
+__pycache__/

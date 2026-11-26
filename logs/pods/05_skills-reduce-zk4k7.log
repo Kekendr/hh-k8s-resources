@@ -1,0 +1,45 @@
+Под: skills-reduce-zk4k7 | узел: docker-desktop | namespace: hh
+Заявки (requests): cpu=1000m, memory=368 МиБ | пределы (limits): cpu=1000m, memory=368 МиБ
+cgroup контейнера: memory.max = 385,875,968 байт = 368.0 МиБ; cpu.max = 1 ядра (100000 100000)
+Хранилище: http://rustfs.hh-storage.svc.cluster.local:9000; нужны части s3://hh-lake/k8s/parts/indexed/part-00..07; отсутствуют: 0
+  k8s/parts/indexed/part-00.json.gz: байты [0, 105,952,423), вакансий варианта 794; посчитал под skills-parts-0-pj8rx
+  k8s/parts/indexed/part-01.json.gz: байты [105,952,423, 211,904,846), вакансий варианта 955; посчитал под skills-parts-1-fjgrz
+  k8s/parts/indexed/part-02.json.gz: байты [211,904,846, 317,857,269), вакансий варианта 846; посчитал под skills-parts-2-f9t4n
+  k8s/parts/indexed/part-03.json.gz: байты [317,857,269, 423,809,692), вакансий варианта 1,029; посчитал под skills-parts-3-gv222
+  k8s/parts/indexed/part-04.json.gz: байты [423,809,692, 529,762,115), вакансий варианта 1,143; посчитал под skills-parts-4-4ps9z
+  k8s/parts/indexed/part-05.json.gz: байты [529,762,115, 635,714,538), вакансий варианта 938; посчитал под skills-parts-5-lb7fd
+  k8s/parts/indexed/part-06.json.gz: байты [635,714,538, 741,666,961), вакансий варианта 809; посчитал под skills-parts-6-7wmfx
+  k8s/parts/indexed/part-07.json.gz: байты [741,666,961, 847,619,384), вакансий варианта 1,031; посчитал под skills-parts-7-bz9k7
+Все части записаны одним Job: True (uid 0c3efa80-8452-4928-a10b-ded3159985c3)
+Части покрывают файл без пропусков и перекрытий: True
+
+Строк данных: 229,388; вакансий варианта: 7,545; с навыками: 6,637
+  k=1: уникальных     3,052 | сумма частот     48,857
+  k=2: уникальных    50,665 | сумма частот    223,836
+  k=3: уникальных   356,245 | сумма частот    896,960
+
+[запись результатов в хранилище]
+  s3://hh-lake/results/k8s_indexed/k1_skills.csv          3,052 строк,       63,454 байт
+  s3://hh-lake/results/k8s_indexed/k2_pairs.csv          50,665 строк,    1,617,494 байт
+  s3://hh-lake/results/k8s_indexed/k3_triples.csv       356,245 строк,   15,391,178 байт
+  s3://hh-lake/results/k8s_indexed/summary.json
+Время reduce: 2.95 с
+Пик памяти контейнера (memory.peak): 306,102,272 байт = 291.9 МиБ
+memory.events: high=0 max=0 oom=0 oom_kill=0
+
+Сверка с ДЗ-3 (топ-10 пар навыков):
+   №  пара навыков                        k8s   ДЗ-3  совпадает
+   1  postgresql + python                2097   2097  да
+   2  python + sql                       1988   1988  да
+   3  git + python                       1790   1790  да
+   4  linux + python                     1592   1592  да
+   5  docker + python                    1244   1244  да
+   6  django framework + python           915    915  да
+   7  git + postgresql                    761    761  да
+   8  javascript + python                 741    741  да
+   9  c++ + python                        734    734  да
+  10  postgresql + sql                    734    734  да
+  совпало строк: 10 из 10
+  sha256 k8s : 5354f749b1a6f90370ab5df1c7cabf0d1d134c24a8e39b8490bd8eeefa9d98a8
+  sha256 ДЗ-3: 5354f749b1a6f90370ab5df1c7cabf0d1d134c24a8e39b8490bd8eeefa9d98a8
+  ИТОГ: топ-10 и sha256 совпадают с ДЗ-3

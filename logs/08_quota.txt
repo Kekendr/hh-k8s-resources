@@ -1,0 +1,104 @@
+Сценарий quota | 2026-11-26 17:07:08 | журнал logs/08_quota.txt
+
+> kubectl apply -f k8s/00-namespaces.yaml
+namespace/hh unchanged
+namespace/hh-storage unchanged
+namespace/hh-quota unchanged
+secret/s3-credentials configured
+secret/s3-credentials configured
+secret/s3-credentials configured
+
+> kubectl apply -f k8s/50-quota.yaml
+resourcequota/hh-quota created
+
+> kubectl describe resourcequota hh-quota -n hh-quota
+Name:            hh-quota
+Namespace:       hh-quota
+Resource         Used  Hard
+--------         ----  ----
+limits.cpu       0     4
+limits.memory    0     1Gi
+pods             0     4
+requests.cpu     0     4
+requests.memory  0     1Gi
+
+Под, который больше всей квоты:
+
+> kubectl apply -f k8s/52-pod-too-big.yaml
+Error from server (Forbidden): error when creating "k8s/52-pod-too-big.yaml": pods "skills-too-big" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=6,requests.cpu=6, used: limits.cpu=0,requests.cpu=0, limited: limits.cpu=4,requests.cpu=4
+(код завершения kubectl: 1)
+
+> kubectl apply -f k8s/51-job-quota.yaml
+job.batch/skills-quota created
+
+[наблюдение за подами: namespace hh-quota, Job skills-quota]
+  [+   1.9 с] skills-quota-0-7t87s           Pending     ContainerCreating
+  [+   1.9 с] skills-quota-1-zlfng           Pending     ContainerCreating
+  [+   1.9 с] skills-quota-2-86fvv           Pending     ContainerCreating
+  [+   1.9 с] skills-quota-4-96pdc           Pending     ContainerCreating
+  [+   2.3 с] квота занята: pods=4 requests.cpu=4 limits.memory=448Mi
+  [+   3.0 с] skills-quota-2-86fvv           Running     
+  [+   6.0 с] skills-quota-0-7t87s           Running     
+  [+   6.0 с] skills-quota-1-zlfng           Running     
+  [+   6.0 с] skills-quota-4-96pdc           Running     
+  [+   7.1 с] skills-quota-0-7t87s           Running     Completed, код 0
+  [+   7.1 с] skills-quota-2-86fvv           Running     Completed, код 0
+  [+   7.1 с] skills-quota-4-96pdc           Running     Completed, код 0
+  [+   8.1 с] skills-quota-0-7t87s           Succeeded   Completed, код 0
+  [+   8.1 с] skills-quota-1-zlfng           Running     Completed, код 0
+  [+   8.1 с] skills-quota-2-86fvv           Succeeded   Completed, код 0
+  [+   8.1 с] skills-quota-4-96pdc           Succeeded   Completed, код 0
+  [+   8.1 с] skills-quota-3-85mt4           Pending     ContainerCreating
+  [+   8.1 с] skills-quota-6-vtc42           Pending     ContainerCreating
+  [+   8.5 с] квота занята: pods=3 requests.cpu=3 limits.memory=336Mi
+  [+   9.2 с] skills-quota-5-xff64           Pending     ContainerCreating
+  [+  13.7 с] skills-quota-1-zlfng           Succeeded   Completed, код 0
+  [+  13.7 с] skills-quota-6-vtc42           Running     
+  [+  14.1 с] квота занята: pods=4 requests.cpu=4 limits.memory=448Mi
+  [+  14.8 с] skills-quota-3-85mt4           Running     
+  [+  14.8 с] skills-quota-6-vtc42           Running     Completed, код 0
+  [+  14.8 с] skills-quota-5-xff64           Running     
+  [+  14.8 с] skills-quota-7-b8wg7           Pending     ContainerCreating
+  [+  16.3 с] skills-quota-3-85mt4           Running     Completed, код 0
+  [+  16.7 с] квота занята: pods=3 requests.cpu=3 limits.memory=336Mi
+  [+  17.4 с] skills-quota-3-85mt4           Succeeded   Completed, код 0
+  [+  17.4 с] skills-quota-6-vtc42           Succeeded   Completed, код 0
+  [+  17.4 с] skills-quota-7-b8wg7           Running     
+  [+  17.7 с] квота занята: pods=2 requests.cpu=2 limits.memory=224Mi
+  [+  18.4 с] skills-quota-5-xff64           Running     Completed, код 0
+  [+  18.4 с] skills-quota-7-b8wg7           Running     Completed, код 0
+  [+  19.8 с] квота занята: pods=0 requests.cpu=0 limits.memory=0
+  [+  20.4 с] skills-quota-5-xff64           Succeeded   Completed, код 0
+  [+  20.4 с] skills-quota-7-b8wg7           Succeeded   Completed, код 0
+  [+  20.6 с] Job skills-quota: Complete (CompletionsReached); succeeded=8 failed=0
+
+[события Kubernetes в namespace hh-quota]
+  [+   0.9 с] Normal  SuccessfulCreate     Job/skills-quota: Created pod: skills-quota-0-7t87s
+  [+   0.9 с] Normal  SuccessfulCreate     Job/skills-quota: Created pod: skills-quota-1-zlfng
+  [+   0.9 с] Normal  SuccessfulCreate     Job/skills-quota: Created pod: skills-quota-2-86fvv
+  [+   0.9 с] Normal  SuccessfulCreate     Job/skills-quota: Created pod: skills-quota-4-96pdc
+  [+   0.9 с] Warning FailedCreate         Job/skills-quota: Error creating: pods "skills-quota-3-nhkpk" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=1,pods=1,requests.cpu=1, used: limits.cpu=4,pods=4,requests.cpu=4, limited: limits.cpu=4,pods=4,requests.cpu=4
+  [+   0.9 с] Warning FailedCreate         Job/skills-quota: Error creating: pods "skills-quota-5-lmdxg" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=1,pods=1,requests.cpu=1, used: limits.cpu=4,pods=4,requests.cpu=4, limited: limits.cpu=4,pods=4,requests.cpu=4
+  [+   0.9 с] Warning FailedCreate         Job/skills-quota: Error creating: pods "skills-quota-6-kgs55" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=1,pods=1,requests.cpu=1, used: limits.cpu=4,pods=4,requests.cpu=4, limited: limits.cpu=4,pods=4,requests.cpu=4
+  [+   1.9 с] Warning FailedCreate         Job/skills-quota: Error creating: pods "skills-quota-3-h8k2b" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=1,pods=1,requests.cpu=1, used: limits.cpu=4,pods=4,requests.cpu=4, limited: limits.cpu=4,pods=4,requests.cpu=4
+  [+   3.9 с] Warning FailedCreate         Job/skills-quota: Error creating: pods "skills-quota-3-ftlm2" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=1,pods=1,requests.cpu=1, used: limits.cpu=4,pods=4,requests.cpu=4, limited: limits.cpu=4,pods=4,requests.cpu=4
+  [+   6.9 с] Warning FailedCreate         Job/skills-quota: Error creating: pods "skills-quota-3-ctzd4" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=1,pods=1,requests.cpu=1, used: limits.cpu=4,pods=4,requests.cpu=4, limited: limits.cpu=4,pods=4,requests.cpu=4
+  [+   7.9 с] Normal  SuccessfulCreate     Job/skills-quota: Created pod: skills-quota-3-85mt4
+  [+   7.9 с] Normal  SuccessfulCreate     Job/skills-quota: Created pod: skills-quota-6-vtc42
+  [+   7.9 с] Warning FailedCreate         Job/skills-quota: Error creating: pods "skills-quota-5-d78rf" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=1,pods=1,requests.cpu=1, used: limits.cpu=4,pods=4,requests.cpu=4, limited: limits.cpu=4,pods=4,requests.cpu=4
+  [+   8.9 с] Normal  SuccessfulCreate     Job/skills-quota: Created pod: skills-quota-5-xff64
+  [+   8.9 с] Warning FailedCreate         Job/skills-quota: Error creating: pods "skills-quota-7-rfn5f" is forbidden: exceeded quota: hh-quota, requested: limits.cpu=1,pods=1,requests.cpu=1, used: limits.cpu=4,pods=4,requests.cpu=4, limited: limits.cpu=4,pods=4,requests.cpu=4
+  [+  12.9 с] Normal  SuccessfulCreate     Job/skills-quota: Created pod: skills-quota-7-b8wg7
+
+> kubectl describe resourcequota hh-quota -n hh-quota
+Name:            hh-quota
+Namespace:       hh-quota
+Resource         Used  Hard
+--------         ----  ----
+limits.cpu       0     4
+limits.memory    0     1Gi
+pods             0     4
+requests.cpu     0     4
+requests.memory  0     1Gi
+
+Сценарий завершён за 22.9 с

@@ -1,0 +1,28 @@
+Под: s3-migrate-w78p5 | узел: docker-desktop | namespace: hh
+Заявки (requests): cpu=1000m, memory=512 МиБ | пределы (limits): cpu=1000m, memory=1024 МиБ
+cgroup контейнера: memory.max = 1,073,741,824 байт = 1,024.0 МиБ; cpu.max = 1 ядра (100000 100000)
+Источник: http://host.docker.internal:9000 | приёмник: http://rustfs.hh-storage.svc.cluster.local:9000 | бакет: hh-lake
+Бакет hh-lake в кластере создан
+  raw/it_vacancies_2024.csv: 847,619,384 байт за 64.3 с (12.6 MiB/с), sha256=303db922b541e444..., размер и хеш совпадают: True
+  results/k8s_measure/k1_skills.csv: 63,454 байт за 0.0 с (2.2 MiB/с), sha256=aa7eebb3ff6ee8d3..., размер и хеш совпадают: True
+  results/k8s_measure/k2_pairs.csv: 1,617,494 байт за 0.2 с (9.6 MiB/с), sha256=6ced941f347403d0..., размер и хеш совпадают: True
+  results/k8s_measure/k3_triples.csv: 15,391,178 байт за 1.3 с (11.5 MiB/с), sha256=35c6395ca8a829d6..., размер и хеш совпадают: True
+  results/k8s_measure/summary.json: 719 байт за 0.0 с (0.0 MiB/с), sha256=167513c4499c32c6..., размер и хеш совпадают: True
+  results/k8s_single/k1_skills.csv: 63,454 байт за 0.0 с (2.5 MiB/с), sha256=aa7eebb3ff6ee8d3..., размер и хеш совпадают: True
+  results/k8s_single/k2_pairs.csv: 1,617,494 байт за 0.2 с (9.9 MiB/с), sha256=6ced941f347403d0..., размер и хеш совпадают: True
+  results/k8s_single/k3_triples.csv: 15,391,178 байт за 1.3 с (11.4 MiB/с), sha256=35c6395ca8a829d6..., размер и хеш совпадают: True
+  results/k8s_single/summary.json: 718 байт за 0.0 с (0.0 MiB/с), sha256=044e4e1398769d06..., размер и хеш совпадают: True
+Перенос занял 67.3 с
+
+Содержимое бакета hh-lake в кластере:
+     847,619,384  raw/it_vacancies_2024.csv
+          63,454  results/k8s_measure/k1_skills.csv
+       1,617,494  results/k8s_measure/k2_pairs.csv
+      15,391,178  results/k8s_measure/k3_triples.csv
+             719  results/k8s_measure/summary.json
+          63,454  results/k8s_single/k1_skills.csv
+       1,617,494  results/k8s_single/k2_pairs.csv
+      15,391,178  results/k8s_single/k3_triples.csv
+             718  results/k8s_single/summary.json
+Пик памяти контейнера (memory.peak): 126,038,016 байт = 120.2 МиБ
+memory.events: high=0 max=0 oom=0 oom_kill=0

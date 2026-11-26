@@ -1,0 +1,3053 @@
+skill1,count
+python,6508
+postgresql,2138
+sql,2005
+git,1828
+linux,1619
+docker,1286
+django framework,936
+javascript,747
+c++,737
+redis,613
+fastapi,612
+java,489
+mysql,455
+rabbitmq,427
+django,425
+c/c++,418
+kubernetes,410
+rest,410
+flask,398
+html,383
+kafka,374
+ооп,361
+php,355
+etl,350
+bash,333
+clickhouse,319
+c#,316
+rest api,316
+api,314
+базы данных,309
+mongodb,281
+golang,272
+react,256
+английский язык,251
+ms sql,243
+css,233
+airflow,224
+celery,224
+pytorch,224
+go,222
+dwh,199
+ci/cd,191
+node.js,173
+работа с базами данных,169
+hadoop,167
+nginx,167
+spark,166
+разработка по,165
+machine learning,164
+backend,162
+pandas,162
+ml,159
+веб-программирование,151
+nosql,148
+sqlalchemy,148
+html5,146
+numpy,144
+asyncio,142
+big data,137
+greenplum,137
+typescript,136
+qt,134
+stl,134
+tensorflow,132
+субд,123
+unit testing,120
+http,115
+opencv,113
+computer vision,112
+aiohttp,111
+gitlab,110
+tcp/ip,101
+работа в команде,101
+oracle,99
+devops,95
+pytest,91
+boost,88
+django rest framework,88
+nlp,86
+css3,85
+apache airflow,84
+matlab,84
+unix,82
+atlassian jira,80
+аналитическое мышление,80
+scala,78
+apache kafka,77
+jenkins,77
+анализ данных,77
+github,75
+обучение и развитие,74
+vue.js,73
+xml,73
+ansible,69
+json,68
+laravel,68
+power bi,68
+elasticsearch,67
+алгоритмы и структуры данных,67
+solid,66
+с#,65
+jquery,62
+aws,61
+1с программирование,60
+js,60
+arm,59
+deep learning,59
+c,58
+машинное обучение,56
+scrum,55
+soap,55
+преподаватель,54
+hive,52
+tdd,52
+drf,51
+json api,51
+нейронные сети,51
+grafana,50
+kotlin,50
+unity,50
+angular,48
+k8s,48
+llm,48
+математическая статистика,48
+удаленная работа,48
+data science,47
+zabbix,47
+bootstrap,46
+orm,46
+redux,45
+docker-compose,44
+1с-битрикс,43
+грамотная речь,43
+программирование,43
+работа с большим объемом информации,43
+graphql,42
+администрирование серверов linux,42
+асинхронное программирование,42
+математическое моделирование,42
+cmake,41
+grpc,41
+android,40
+bitrix,40
+websocket,40
+cuda,39
+.net framework,38
+it,38
+ms sql server,38
+алгоритмы,38
+математический анализ,38
+информационные технологии,37
+ai,36
+scipy,36
+оптимизация кода,36
+математическое программирование,35
+работа с детьми,35
+java script,34
+rust,34
+групповое обучение,34
+обучение,34
+data analysis,33
+scikit-learn,33
+vuejs,33
+микросервисная архитектура,33
+cassandra,32
+agile project management,31
+tableau,31
+adobe photoshop,30
+gitlab ci,30
+stm32,30
+fast api,29
+vba,29
+vue,29
+информационная безопасность,29
+преподавание,29
+разработка технических заданий,29
+1с: предприятие 8,28
+agile,28
+atlassian confluence,28
+elk,28
+perl,28
+tensorrt,28
+ответственность,28
+dsp,27
+ms visual studio,27
+openstack,27
+pyspark,27
+ruby,27
+scada,27
+грамотность,27
+aiogram,26
+websockets,26
+cms wordpress,25
+crm,25
+ios,25
+jira,25
+keras,25
+mlflow,25
+transact-sql,25
+коммуникабельность,25
+ajax,24
+bi,24
+frontend,24
+maple,24
+opengl,24
+design patterns,23
+ms excel,23
+prometheus,23
+s3,23
+yii,23
+организация учебного процесса,23
+пользователь пк,23
+разработка компьютерных игр,23
+blockchain,22
+fpga,22
+python3,22
+shell scripting,22
+spring framework,22
+администрирование сайтов,22
+битрикс24,22
+bdd,21
+kiss,21
+ms powerpoint,21
+postgressql,21
+restful api,21
+svn,21
+swagger,21
+ориентация на результат,21
+ai/ml,20
+arenadata,20
+embedded,20
+gpt,20
+mssql,20
+reactjs,20
+ros,20
+vertica,20
+автоматизация процессов,20
+разработка нового продукта,20
+рефакторинг кода,20
+angularjs,19
+git-flow,19
+html/css,19
+https,19
+onnx,19
+r,19
+react.js,19
+selenium,19
+tornado,19
+автоматизация,19
+управление командой,19
+apache spark,18
+azure,18
+bottle,18
+crypto,18
+figma,18
+groovy,18
+joomla cms,18
+linq,18
+lua,18
+php5,18
+qa,18
+solidity,18
+креативность,18
+робототехника,18
+cv,17
+geoserver,17
+nifi,17
+postgres,17
+pydantic,17
+roblox,17
+web application development,17
+аналитика,17
+графические редакторы,17
+деловая коммуникация,17
+искусственный интеллект,17
+тестирование,17
+3d моделирование,16
+delphi,16
+freertos,16
+gpu,16
+leaflet,16
+multithreading,16
+next.js,16
+oracle pl/sql,16
+pyqt,16
+python 3,16
+scratch,16
+selenium ide,16
+yandex cloud,16
+кроссбраузерная верстка,16
+линейное программирование,16
+математика,16
+1с,15
+asp.net,15
+cloud platforms,15
+databases,15
+kvm,15
+mac os,15
+mvc,15
+startups,15
+symfony,15
+web,15
+web services,15
+паттерны проектирования,15
+сетевые технологии,15
+языки программирования,15
+1c: erp,14
+amocrm,14
+bitbucket,14
+mercurial,14
+microservices,14
+ms access,14
+open source,14
+pascal,14
+powershell,14
+shell,14
+u-boot,14
+ui,14
+verilog hdl,14
+линейная алгебра,14
+с,14
+alembic,13
+apache superset,13
+arduino,13
+avr,13
+cms bitrix,13
+cnn,13
+ethernet,13
+julia,13
+llama,13
+mathcad,13
+matplotlib,13
+rpa,13
+sailfish os,13
+systemverilog,13
+teamcity,13
+terraform,13
+web-дизайн,13
+windows,13
+высшее образование,13
+проведение тестирований,13
+работа в условиях многозадачности,13
+руководство командой разработчиков,13
+с++,13
+создание сайтов,13
+техническая документация,13
+blender 3d,12
+buildroot,12
+can,12
+catboost,12
+chatgpt,12
+ddd,12
+dl,12
+highload,12
+iptables,12
+langchain,12
+rtl,12
+sap,12
+telegram,12
+telethon,12
+vmware,12
+yocto,12
+адаптивная верстка,12
+компьютерное зрение,12
+микросервисы,12
+основы программирования,12
+схемотехника электронного оборудования,12
+.net core,11
+3d,11
+abap,11
+d3.js,11
+data mining,11
+erp,11
+fortran,11
+gcc,11
+postman,11
+pycharm,11
+qml,11
+sass,11
+swift,11
+teamleading,11
+tensor,11
+uart,11
+ubuntu,11
+wordpress,11
+zeromq,11
+вычислительная математика,11
+опытный пользователь пк,11
+программирование микроконтроллеров,11
+системное мышление,11
+умение работать в условиях многозадачности,11
+assembler,10
+bpmn,10
+confluence,10
+dbt,10
+debian,10
+digital marketing,10
+flutter,10
+full stack,10
+mathematical analysis,10
+multithread programming,10
+objective-c,10
+openshift,10
+qlikview,10
+react native,10
+requests,10
+sdn,10
+sds,10
+sql server,10
+sqlite,10
+ssh,10
+tilda,10
+vhdl,10
+yolo,10
+администрирование,10
+администрирование сетевого оборудования,10
+ит-архитектура,10
+микроконтроллеры,10
+написание текстов,10
+нейросети,10
+подбор персонала,10
+проектирование высоконагруженных систем,10
+разработка cms,10
+схд,10
+умение работать с детьми,10
+управление проектами,10
+ansi c++,9
+autodesk revit,9
+bert,9
+business intelligence systems,9
+data engineer,9
+dax,9
+development,9
+dicom,9
+embedded systems,9
+google cloud platform,9
+gunicorn,9
+msvs,9
+nuxt,9
+oam,9
+olap,9
+pgsql,9
+puppet,9
+restapi,9
+sales skills,9
+scrapy,9
+simulink,9
+unittest,9
+ux,9
+vr,9
+webpack,9
+бпла,9
+внедрение систем информационной безопасности,9
+ескд,9
+организаторские навыки,9
+проведение презентаций,9
+разработка поисковых технологий,9
+сетевые протоколы,9
+теория вероятностей,9
+умение работать в коллективе,9
+1с: бухгалтерия,8
+access,8
+adas,8
+android sdk,8
+apache,8
+asr,8
+dagster,8
+dpdk,8
+gitlab ci/cd,8
+html-верстка,8
+influxdb,8
+kanban,8
+kernel,8
+lte,8
+lte/5g,8
+make,8
+mathematical modeling,8
+minecraft,8
+mips,8
+octave,8
+onnx runtime,8
+openbmc,8
+pl/pgsql,8
+powerbi,8
+rasa,8
+raspberry pi,8
+rtos,8
+superset,8
+symphony,8
+uml,8
+unreal engine,8
+verilog,8
+visual studio,8
+visual studio c#,8
+xilinx,8
+аналитический склад ума,8
+веб-дизайн,8
+динамический анализ,8
+индивидуальное обучение,8
+классическое машинное обучение,8
+настройка сетевых подключений,8
+парсинг,8
+работа с компьютером,8
+работа с людьми,8
+разработка инструкций,8
+разработка интеграций,8
+разработка платформы,8
+разработка проектной документации,8
+реверс инжиниринг,8
+статический анализ,8
+техническая поддержка,8
+точность и внимательность к деталям,8
+управление разработкой,8
+хранилище данных,8
+apache nifi,7
+ar,7
+asic,7
+asterisk,7
+classification,7
+clearml,7
+csb-system,7
+ddr,7
+erp systems,7
+es6+,7
+freeswitch,7
+i2c,7
+iot,7
+kibana,7
+ldap,7
+libvirt,7
+lora,7
+modbus,7
+natural language processing,7
+nlu,7
+no-code,7
+object detection,7
+oop,7
+openresty,7
+openvswitch,7
+qemu,7
+qgis,7
+qlik sense,7
+regexp,7
+rethinkdb,7
+ros2,7
+saas,7
+sanic,7
+sentry,7
+software development,7
+ssas,7
+ssis,7
+ubuntu server,7
+web3,7
+wpf,7
+xgboost,7
+zapier,7
+автоматизированное тестирование,7
+база данных: oracle,7
+битрикс,7
+веб-разработка,7
+деловая переписка,7
+деловое общение,7
+имитационное моделирование,7
+компас-3d,7
+недекларируемые возможности,7
+отчеты на базе web,7
+плис,7
+поддержка систем erp-класса,7
+поддержка систем mes-класса,7
+поддержка систем wms-класса,7
+разработка продукта,7
+разработчик,7
+сертификационные испытания,7
+системное программирование,7
+статистический анализ,7
+управление временем,7
+уязвимости,7
+цифровая обработка сигналов,7
+цос,7
+amesim,6
+astra,6
+autotools,6
+bare-metal,6
+beautifulsoup,6
+blender,6
+c/с++,6
+caffe,6
+centos,6
+containers,6
+dry,6
+elastic,6
+elixir,6
+embedded linux,6
+english,6
+erlang,6
+erp-системы на базе 1с,6
+fastreport,6
+flask framework,6
+fullstack,6
+gis,6
+impala,6
+informatica,6
+instance segmentation,6
+iohttp,6
+jupyter notebook,6
+l4t,6
+lisp,6
+minio,6
+modx,6
+neptune,6
+nest.js,6
+net framework,6
+odoo,6
+ovn,6
+pattern recognition,6
+php7,6
+prunning,6
+pyside,6
+python 3.9,6
+qt5,6
+qtwebengine,6
+quantization,6
+"rest, grpc, websocke",6
+salebot,6
+simscape,6
+sip,6
+socketio,6
+solidworks,6
+solr,6
+starlette,6
+streamlit,6
+tcl,6
+tcp/udp/ip,6
+unix shell scripts,6
+visual basic,6
+wi-fi,6
+wolfram matematica,6
+yii2,6
+zoom,6
+автоматизация производства,6
+асу тп,6
+бизнес-анализ,6
+высокая энергичность и инициативность,6
+инженерные системы,6
+любовь к детям,6
+модель osi,6
+настройка пк,6
+настройка по,6
+обучение и консультации,6
+организация мероприятий,6
+основы баз данных,6
+проактивность,6
+разработка python,6
+системная интеграция,6
+теория машинного обучения,6
+тестирование баз данных,6
+умение верстать сайты,6
+учитель,6
+.net,5
+1c,5
+3d programmer,5
+3d-графика,5
+a/b-experiments,5
+adobe illustrator,5
+amazon web services,5
+apache hive,5
+apollo,5
+arenadata db,5
+cadence,5
+cats,5
+directx11,5
+django rest,5
+ecs,5
+efk,5
+entity framework,5
+firewall,5
+game programming,5
+gimp,5
+graphics,5
+graphics programmer,5
+haskell,5
+helm,5
+hibernate orm,5
+information security,5
+integromat,5
+jtag,5
+"kafka, rabbitmq",5
+kamailio,5
+keil,5
+llvm,5
+logstash,5
+lorawan,5
+mapreduce,5
+mathematical programming,5
+mavlink,5
+maxscript,5
+mlops,5
+modelica,5
+modeling,5
+mpi,5
+nas,5
+nats,5
+nestjs,5
+nsight,5
+olap (online analytical processing),5
+owl,5
+pacs,5
+phpmyadmin,5
+pl/python,5
+pl/sql,5
+plc,5
+poetry,5
+presto,5
+proxy,5
+psycopg2,5
+pyside6,5
+python 2,5
+raid,5
+rdf,5
+recommender systems,5
+redmine,5
+revel,5
+reverse engineering,5
+revit api,5
+rtpengine,5
+samba,5
+simulation modeling,5
+sklearn,5
+slurm,5
+ssl,5
+ssrs,5
+stm,5
+storage,5
+tarantool,5
+team management,5
+transformers,5
+tts,5
+udp,5
+unit-тесты,5
+unity 3d,5
+unity3d,5
+usb,5
+uvicorn,5
+uvm,5
+voice transcription,5
+voip,5
+wso2,5
+zio,5
+автоматизация технологических процессов,5
+алгоритмизация,5
+архитектура,5
+графический дизайн,5
+детская психология,5
+информатика,5
+исполнительность,5
+код-ревью,5
+коммерческая разработка,5
+многопоточность,5
+навык преподавания,5
+написание научных статей,5
+нефтегазовое оборудование,5
+опп,5
+программист,5
+проектная документация,5
+протоколы коммуникаций,5
+профессиональное владение одним или несколькими инструментами,5
+система сбора данных,5
+спортивные мероприятия,5
+техническое зрение,5
+техническое обслуживание,5
+умение работать в команде и самостоятельно,5
+управление рисками,5
+форсайт,5
+язык программирования,5
+1с: управление торговлей,4
+3d max,4
+5g,4
+aiohtpp,4
+allure,4
+altium designer,4
+ardupilot,4
+asinc.io,4
+atc,4
+audio,4
+autodesk maya,4
+automation,4
+backend developer,4
+bcrypt,4
+bgp,4
+bs4,4
+carla,4
+cdc,4
+ceph,4
+clean architecture,4
+cms,4
+codesys,4
+conan,4
+conda,4
+cvat,4
+cистемы управления базами данных,4
+data,4
+data lake,4
+databricks,4
+developer,4
+dhcp,4
+django rest api,4
+"django, postgresql, redis, clickhouse",4
+djangoorm,4
+ec2,4
+edtech,4
+elastic search,4
+elt,4
+embedded engineer,4
+etc,4
+ext js,4
+fastcgi,4
+flash mysql,4
+gcp,4
+gdb,4
+gitlab-ci,4
+gitlabci,4
+green plum,4
+gstreamer,4
+http/https,4
+iceberg,4
+kerberos,4
+lang chain,4
+learning management system,4
+linux shell,4
+lms,4
+mapinfo professional,4
+mariadb,4
+mathematics,4
+maxpatrol,4
+memcached,4
+ml-библиотеки,4
+mongo db,4
+ms internet,4
+ms visio,4
+multiprocessing,4
+multithreaded programming,4
+music generation,4
+music source separation,4
+ner,4
+neural nets,4
+nodejs,4
+npu,4
+ntp,4
+numba,4
+object pascal/delphi,4
+opencart,4
+oracle application express,4
+osi,4
+pcie,4
+pentest,4
+pl,4
+pl\sql,4
+podman,4
+posix,4
+postgre,4
+power query,4
+programming,4
+protobuf,4
+qt / pyqt,4
+rdbms,4
+rsa,4
+ruby on rails,4
+saga,4
+san,4
+scripting,4
+scss,4
+search ranking,4
+selectel,4
+self-driving,4
+sge,4
+slam,4
+snmp,4
+soc,4
+spacy,4
+speech enhancement,4
+spring boot,4
+swiftui,4
+t-sql,4
+teradata,4
+torch,4
+trello,4
+trino,4
+uipath,4
+visiology,4
+web-разработка,4
+windows os,4
+wireless,4
+адекватность,4
+анализ кода,4
+аналитические исследования,4
+беспилотный транспорт,4
+бизнес-системы,4
+ведение переговоров,4
+верификация,4
+верстка,4
+гис,4
+гост,4
+желание обучаться,4
+инженерная инфраструктура и сети,4
+информационные системы,4
+картография,4
+модульное тестирование,4
+навыки презентации,4
+обновление конфигурации 1с,4
+ответственность и пунктуальность,4
+планирование карьеры,4
+"плис, цос, soc, vhdl, system verilog, rtl, matlab, c/c++, stm32, микроконтроллеры",4
+плк,4
+пуско-наладочные работы,4
+работа с оргтехникой,4
+работа с системами аналитики,4
+разработка,4
+разработка логистики,4
+разработка мобильных приложений,4
+сomputer vision,4
+сапр,4
+станки чпу,4
+тестирование пользовательского интерфейса,4
+техническое задание,4
+умение объяснять,4
+умение принимать решения,4
+умение эффективно работать в команде,4
+усердность,4
+ядро linux,4
+#devops #sre #kubernetes #k8s #terraform #python #grafana #sitereliabilityengineer,3
+1с: документооборот,3
+1с: зарплата и кадры,3
+3d печать,3
+active directory,3
+ai frameworks,3
+alchemy,3
+alt linux,3
+altera,3
+analytical skills,3
+apache flink,3
+apache hadoop,3
+arenadatadb,3
+arinc,3
+aso-кубы,3
+astra linux,3
+astropy,3
+autocad,3
+basic,3
+beautiful soup,3
+beautifulsoupe,3
+bigdata,3
+bioinformatics,3
+bitrix24,3
+blacksheep,3
+blockchain platforms,3
+bluetooth,3
+bmc,3
+boost.asio,3
+c++ 14,3
+c++ 17,3
+caffe tensorflow,3
+canvas,3
+cdv (coverage driven verification),3
+chef,3
+ci,3
+ci / cd,3
+ci/cd pipeline,3
+classic ml,3
+clickup,3
+cloud,3
+code review,3
+cognos bi,3
+compiler,3
+composer,3
+computervision,3
+consul,3
+couchbase,3
+dag (directed acyclic graphs),3
+dart,3
+dashboards,3
+data engineering,3
+data lakes,3
+data mining: business analytica,3
+data scientist,3
+dbeaver,3
+dcom,3
+deltalake,3
+devexpress,3
+"docker, git, cli",3
+"docker/kubernetes, zio.",3
+doker,3
+dramatiq,3
+dremio,3
+ds,3
+echo,3
+embedded c,3
+es6,3
+etcd,3
+ethereum,3
+ffmpeg,3
+fine-tuning,3
+front-end,3
+gamedev,3
+gap,3
+gdal,3
+gin,3
+google analytics,3
+google api,3
+google bigquery,3
+google cloud,3
+gtest,3
+gtk+,3
+gui linux,3
+hack,3
+hardhat,3
+hdfs,3
+hft,3
+hisilicon,3
+hue,3
+huggingface,3
+hysys,3
+i2s,3
+imgui,3
+itsm,3
+jasper,3
+junior,3
+jupiter,3
+kafka message streaming,3
+keras pytorch,3
+labview,3
+less,3
+lidar,3
+linux kernel,3
+makefile,3
+mangodb,3
+mathematical statistics,3
+matplotlib/plotly,3
+mdm,3
+mil,3
+mips/arm,3
+modelsim,3
+mqtt,3
+ms movie maker,3
+ms powerbi,3
+ms visual c++,3
+ms visual code,3
+ms word,3
+mvp,3
+n8n,3
+nb-iot,3
+net,3
+net 6,3
+net framwework,3
+netconf,3
+ngnix,3
+nlp (natural language processing),3
+numpy scikit-learn,3
+openai,3
+openapi,3
+openembedded,3
+opentelemetry,3
+openwrt,3
+oracle db,3
+oracle hyperion,3
+pgadmin,3
+php (bitrix),3
+"play, akka-http, akka-streams, monix, cats, phoenix",3
+plotly,3
+plpgsql,3
+postgesql,3
+power business intelligence,3
+power pivot,3
+prom/grafana,3
+pyqt5,3
+pyramid,3
+qliksense,3
+qt4,3
+rag,3
+raspberrypi,3
+react js,3
+remote,3
+retail,3
+risc,3
+risc-v,3
+riscv,3
+rs-485,3
+rt (constraint random test),3
+sap bi,3
+sas,3
+sas ma,3
+sas rtdm,3
+seo,3
+server side events,3
+sh,3
+siem,3
+socket,3
+softwate architecture,3
+sota,3
+spark sql,3
+spi,3
+spider project,3
+sql-запросы,3
+squid,3
+sre,3
+step7,3
+sva (systemverilog assertions),3
+swaggerui,3
+synopsys,3
+system v,3
+systemc,3
+telecommunications,3
+terraforn,3
+test case,3
+testrail,3
+tfs,3
+tia portal,3
+truffle,3
+unisim design,3
+vector databases,3
+visual studio code,3
+vs code,3
+vtk,3
+web-программирование,3
+web-сервер,3
+webassembly,3
+webgl,3
+webrtc,3
+windows xp,3
+wireshark,3
+wolfram mathematica,3
+wxwidgets,3
+xpath,3
+yandex.cloud,3
+yandexcloud,3
+zigbee,3
+автоматизация тестирования,3
+автотестирование,3
+английский — a2 — элементарный,3
+архитектура по,3
+архитектура процессора,3
+базовые знания sql,3
+бд,3
+бизнес-консультирование,3
+биржевые торги,3
+ведение документации,3
+дизайн,3
+дизайн интерфейсов,3
+дистанционное обучение,3
+дружелюбие,3
+желание работать и развиваться,3
+желание учиться и развиваться,3
+знание ms office,3
+знание sql,3
+игровое по,3
+ии,3
+коммерческая разработка на python,3
+коммуникативные навыки,3
+логистика,3
+матанализ,3
+машинное зрение,3
+методы многопоточного программирования,3
+микроконтроллер,3
+микропроцессорная техника,3
+модульные тесты,3
+нагрузочное тестирование,3
+наставничество,3
+нейронные сети и их архитектура,3
+обработка изображений,3
+обучаемость,3
+овен,3
+онлайн,3
+оперативный поиск информации в сети интернет,3
+оптимизация запросов,3
+"опытный пользователь пк, знание ms office",3
+основы проектного управления,3
+ответственный подход к работе,3
+отчётность о результатах разработки,3
+педагогика,3
+подготовка презентаций,3
+позитивное мышление,3
+поиск информации в интернет,3
+построение бд,3
+проведение мастер-классов,3
+проектирование пользовательских интерфейсов,3
+работа с авариями,3
+работа с банками,3
+радиокружок,3
+разговорный английский,3
+разработка встроенного по,3
+реляционные базы данных,3
+ручное тестирование,3
+с/с++,3
+с/с++/с#,3
+сбор и анализ информации,3
+серверное программирование,3
+си,3
+система сборки,3
+системная архитектура,3
+системное тестирование,3
+системный анализ,3
+скд,3
+создание архитектуры для высоконагруженных проектов,3
+статистика,3
+стрессоустойчивость,3
+структура данных,3
+творческое мышление,3
+тестирование по,3
+технический английский,3
+техническое образование,3
+торговая площадка,3
+тср/ip,3
+умение организовать работу,3
+умение пользоваться git,3
+умение разбираться в чужом коде,3
+управление интернет-проектами,3
+управление процессами,3
+управленческий учет,3
+финансы,3
+формальная верификация,3
+фреймворк qt,3
+функциональная верификация,3
+функциональное тестирование,3
+численные методы,3
+широкий кругозор,3
+юнит тесты,3
+1c erp,2
+1c: бухгалтерия,2
+1c: предприятие,2
+1с: производство,2
+1с: розница,2
+1с: управление производственным предприятием,2
+1с:edt,2
+1с:исполнитель,2
+ace,2
+activedirectory,2
+adobe dreamweaver,2
+agile methodologies,2
+ahb,2
+air tranportation,2
+airtable,2
+akka,2
+alt software,2
+amba chi,2
+analyst,2
+ansys,2
+anvil,2
+apache camel,2
+apache cassandra,2
+apache http server,2
+apache iceberg,2
+api gateway,2
+api key,2
+api интерфейсов,2
+arangodb,2
+artificial intelligence,2
+asm,2
+asp.net core,2
+async,2
+atmega,2
+autodesk inventor,2
+automated recovery testing,2
+automotive,2
+avalonia,2
+aveva software,2
+avro,2
+awk,2
+axi,2
+b2b,2
+back-end,2
+backend-разработка на python,2
+bamboo,2
+beautifulso,2
+betaflight,2
+big data-инженерия,2
+bigdata dwh,2
+bios,2
+bitbacket,2
+black box testing,2
+blockly,2
+bubble,2
+business intelligence,2
+"c# (base types library, generics)",2
+c++11,2
+c++14,2
+camunda,2
+canbus,2
+cc+,2
+celery + rabbitmq,2
+chibios,2
+chromecast,2
+ci/cd gitlab,2
+ci/cd pipelines,2
+ci\cd,2
+cispr 25,2
+citrix,2
+cleanswift,2
+codeigniter,2
+computer science,2
+continuous integration,2
+control expert,2
+corba,2
+cortex m4/m3,2
+cortex-m,2
+cqrs,2
+css-верстка,2
+cubeide,2
+cypress,2
+dash,2
+dashboard bi,2
+data quality,2
+data-as-a-code,2
+dataflow,2
+datalens clickhouse,2
+datascience,2
+dba,2
+dbaas,2
+dds,2
+deb,2
+debezium,2
+deeplearning,2
+defi,2
+detection,2
+devsecops,2
+devtools,2
+dfs,2
+dft,2
+diffusion,2
+digital content creation,2
+digital signatures,2
+django 2.2,2
+django orm,2
+django-admin,2
+docker compose,2
+docker/kubernetes,2
+domain driven design,2
+dvc,2
+e-commerce,2
+ecc,2
+embarcadero delphi,2
+encryption,2
+engineering,2
+erp-системы,2
+ethers.js,2
+ethers.rs,2
+etherscan,2
+etl / self service etl,2
+etl/elt,2
+event sourcing,2
+evm,2
+evm-compatible chains,2
+fabricjs,2
+fastapi + tortoiseorm,2
+fasttext,2
+fec,2
+fetch,2
+fft,2
+firebase,2
+flask dash,2
+flutter flow,2
+forge,2
+foundry,2
+ftp,2
+func,2
+fuzzing,2
+game engine,2
+gan,2
+gazebo,2
+gcc/gdb,2
+gigadevice,2
+gitlab-runners,2
+glsl,2
+gnss,2
+googletest,2
+greenplum db,2
+groove,2
+gsm,2
+gsm устройства,2
+gui,2
+gurobi,2
+hbase,2
+hibernate,2
+horovod,2
+http4s/sttp,2
+ide,2
+informatica powercenter,2
+interviews,2
+iron python,2
+isa-95,2
+iso 11452,2
+iso 16750,2
+iso 7637,2
+istbq,2
+it-технологии,2
+javascipt,2
+jenkis,2
+jest,2
+jetbrains phpstorm,2
+jetson,2
+jpa,2
+js/react,2
+json rest api,2
+jsp,2
+junit,2
+jupyter,2
+"kafka,",2
+kafka.,2
+keycloak,2
+kinesis,2
+knime,2
+kuberflow,2
+libre,2
+lightfm,2
+lightgbm,2
+linux cli,2
+litestar,2
+loki,2
+luxms,2
+machine learning engineer,2
+make/cmake,2
+mathematical,2
+medtech,2
+mfc,2
+microchip,2
+microservice architecture,2
+middle,2
+mindbox,2
+miracast,2
+mistral,2
+ml/dl,2
+mockito,2
+modicon,2
+monix,2
+mpp,2
+ms azure,2
+ms exchange,2
+ms office,2
+ms power bi,2
+ms power query,2
+ms vba,2
+ms visual basic,2
+music,2
+mvvm,2
+mypy,2
+mysql gui tools,2
+nats.io,2
+neo4j,2
+net 4/0+,2
+nextflow,2
+nexus,2
+nfc,2
+no-code development,2
+node,2
+node-red,2
+nordic nrf,2
+notion,2
+nsq,2
+nvidia triton,2
+ocr,2
+on-premise,2
+on-premise решения,2
+open ai,2
+open telemetry,2
+open-source,2
+openai api,2
+opencl,2
+openidconnect,2
+openssl,2
+openvino,2
+openzeppelin,2
+oracle bi,2
+oracle crm,2
+oracle database,2
+oracle hyperion planning,2
+"oracle, mysql, postgresql",2
+oss,2
+owasp,2
+ozon,2
+parquet,2
+pci dss,2
+peewee,2
+pentaho,2
+"pep-8, docstrings",2
+pgbouncer,2
+phoenix,2
+photon,2
+photoshop,2
+pi data,2
+pinlayout,2
+pipeline,2
+pixhawk,2
+postgrees,2
+postgres pro,2
+postgrespro,2
+postgress,2
+primereact,2
+primo,2
+production,2
+prognoz,2
+proptech,2
+psql,2
+pug,2
+pulsar,2
+puppeteer,2
+px4,2
+pygame,2
+"pyqt, scipy, numpy",2
+python 3.6,2
+python core,2
+pytorch/tensorflow,2
+quarkus,2
+questasim,2
+radar,2
+raster arts,2
+react-native,2
+recsys,2
+reporting,2
+research,2
+ros/ros2,2
+rs-422,2
+rxjava,2
+s3 minio,2
+sap erp,2
+sass/scss,2
+scada softwares​​​​​​​,2
+sdk,2
+sdlc,2
+seaborn,2
+security operation center,2
+segmentation,2
+selenium webdriver,2
+senior,2
+serverless yandex cloud,2
+shared memory,2
+sherpa,2
+signal processing,2
+signals,2
+simatic wincc flexible,2
+smart contracts,2
+snakemake,2
+softplc,2
+software architecture,2
+spa,2
+sparql,2
+spec,2
+sphinx,2
+splunk,2
+sqalchemy,2
+sql alchemy,2
+stm 32,2
+subversion,2
+svelte,2
+swift alliance,2
+synopsys spyglass,2
+tailwind,2
+talend studio,2
+"tcp/ip, opc",2
+tdorp,2
+team lead,2
+techlead,2
+telebot,2
+tenderly,2
+tenforflow,2
+test driven development,2
+threading,2
+timescaledb,2
+ton,2
+tortoise-orm,2
+tracking,2
+trustzone,2
+ts,2
+typing,2
+uat-тестирование,2
+ue4,2
+ue5,2
+uefi,2
+ui-frameworks,2
+ui/ux,2
+uniswap,2
+unix-системы,2
+unreal,2
+unreal engine 4,2
+unreal engine 5,2
+up,2
+usart,2
+vanessa,2
+vbscript,2
+vivado,2
+vivаdо,2
+vpn,2
+vr/ar,2
+vue js,2
+vеrilоg,2
+vнdl,2
+waf,2
+wandb,2
+wcf,2
+web api (rest),2
+web design,2
+web разработка,2
+web-socket,2
+web-интерфейс,2
+wifi,2
+wildberries,2
+windows forms,2
+world machine,2
+x86,2
+xdr,2
+yandex,2
+yandex api llm,2
+yandex.datalens,2
+ydb,2
+yii 2,2
+yolo5,2
+yolo8,2
+автотесты,2
+администрирование серверов windows,2
+анализ продаж,2
+анализ рынка,2
+анализ требований,2
+английский — b1 — средний,2
+архитектура ис,2
+ассинхронное программирование,2
+асу,2
+асутп,2
+ацп,2
+ацп/цап,2
+балансировка нагрузки,2
+бас,2
+бвс,2
+бенчмаркинг,2
+библиотеки: statsmodels catboost glm,2
+бинарный поиск,2
+битрикс 24,2
+блокчейн,2
+блокчейн ноды,2
+быстро учусь,2
+бэкенд разработчик,2
+веб приложения,2
+верстка сайтов,2
+взаимодействие с открытым api компании meta,2
+визуализация данных,2
+временные ряды,2
+готовность обучаться,2
+грамотная устная и письменная речь,2
+групповые программы,2
+деловая этика,2
+дружелюбность,2
+"знакомство с шаблонами проектирования grasp, gof",2
+знание 1с,2
+знание английского языка,2
+индивидуальный подход,2
+инициативность,2
+интеграционное тестирование,2
+интеграция с внешними сервисами,2
+исследовательский анализ данных,2
+ит,2
+классические подходы cv,2
+командировки,2
+командообразование,2
+комплексное тестирование,2
+компьютерная грамотность,2
+компьютерная графика,2
+компьютерная лингвистика,2
+компьютерные курсы,2
+контроль качества,2
+криптография,2
+кт-178,2
+кхд,2
+лингвистика,2
+логика,2
+многозадачность,2
+многопоточное программирование,2
+мотивация персонала,2
+мэк 61131-3,2
+мэк 61161-3,2
+мэк 61499,2
+навыки межличностного общения,2
+навыки работы с docker/docker-compose,2
+найм персонала,2
+настройка dns,2
+ноды,2
+нормативно-техническая документация,2
+обработка сигналов,2
+обучение нейронных сетей,2
+опыт работы с postgresql/mongodb/redis,2
+опыт работы с детьми,2
+опыт работы с системами контроля версий,2
+опыт работы с системами отслеживания ошибок,2
+организация мероприятий для сотрудников,2
+основы гейм-дизайна,2
+отличное владение пк,2
+подготовка уроков,2
+подтягивание на турнике :),2
+позитивное тестирование,2
+позитивный настрой,2
+покрытие тестами своего кода,2
+политика тестирования,2
+понимание основ объектно-ориентированного программирования,2
+постановка задач разработчикам,2
+прогнозирование,2
+программирование 3d-графики,2
+программирование и обслуживание систем,2
+проектирование,2
+проектирование ha/hl систем,2
+проектная работа,2
+промышленные роботы,2
+публичные выступления,2
+пунктуальность,2
+работа с реляционными базами данных,2
+радиолокация,2
+разработка алгоритмов,2
+разработка архитектуры по,2
+разработка микросервисной архитектуры,2
+разработка приложений для пк,2
+разработка системного по,2
+разработка тестирования,2
+разработка чат-бота,2
+разработки по под мк серийного коммерческого оборудования,2
+регрессионное тестирование,2
+репетитор,2
+рефакторинг и оптимизация по,2
+роботехника,2
+роботизация,2
+руководство коллективом,2
+руководство командой,2
+рынок ценных бумаг,2
+"с++ (windows, linux)",2
+сodesys 3.5,2
+сам-системы,2
+самокритичность,2
+самостоятельность,2
+сбис,2
+свч,2
+сервисная архитектура,2
+сертификация,2
+сибком,2
+системы мониторинга сетей,2
+системы связи,2
+снк,2
+соблюдение дедлайнов,2
+социальные сети,2
+способность быстро обучаться,2
+средства криптографической защиты информации,2
+стажировка,2
+структуры данных,2
+"субд, sql",2
+субдд: ms sql postgresql oracle,2
+теория тестирования,2
+тест-план,2
+техническая экспертиза,2
+увлечённость и самомотивация,2
+"умение писать чистый код, понимание принципов ооп, solid",2
+умение работать в команде,2
+умение работать одному и в команде,2
+физик,2
+физика,2
+фильтр калмана,2
+финансовая математика,2
+фотограмметрия,2
+фронтенд,2
+хеши,2
+цифровая обработка сигнала,2
+чтение электросхем,2
+эдо,2
+электроника,2
+эльбрус,2
+я.облако,2
+языковые модели,2
+#юмани #юмани #юmoney #it #финтех #dwh #python #bi разработка #ssis #ssas #sql #power bi #sql server,1
+.net (c#),1
+.net 6+,1
+.net6,1
+1с-bitrix,1
+1с: комплексная автоматизация,1
+1с: предприятие,1
+1с: специалист,1
+2d/3d detection,1
+3d зрение,1
+3ds max,1
+a/b tests,1
+a/b тесты,1
+acid,1
+acl,1
+acrm,1
+activemq,1
+ad hoc analysis,1
+adb,1
+ado.net,1
+adobe after effect,1
+adobe indesign,1
+adobe premier,1
+adobe premier pro,1
+adobe premiere,1
+adsense,1
+ai development,1
+ai models,1
+aiohhtp,1
+aiopika,1
+airflow dag,1
+ajax devops,1
+albato,1
+alertmanager,1
+allfusion erwin data modeler,1
+allwinner,1
+amocrm api,1
+amq,1
+android studio,1
+angular 12+,1
+annotations,1
+ansi,1
+ansi с,1
+ant.d,1
+anthropic,1
+antlr,1
+anylogic,1
+anylogistix,1
+aosp,1
+apache ant,1
+apache maven,1
+apache tika,1
+apashe airflow,1
+apex,1
+api (rest),1
+api chatgpt,1
+api revit,1
+app inventor,1
+app store,1
+appinventor,1
+appium,1
+arcgis,1
+architecture,1
+architecture framework,1
+arcore,1
+arenadata db / green plum,1
+arkit,1
+arm cortex,1
+arm cortex m,1
+arm cortex-a,1
+armv7,1
+armv8,1
+asincio,1
+asn,1
+asrm,1
+async.io,1
+asynchronous transactions,1
+ataccama,1
+att&ck,1
+autoconf,1
+automake,1
+automl,1
+"aws (gamelift, rds)",1
+aws sagemaker,1
+awt,1
+azure data factory,1
+azure databricks,1
+azure devops,1
+azure ml,1
+babel,1
+back,1
+backbone,1
+backend разработка,1
+backend-разработка,1
+"bash, python",1
+beautifulsoup4,1
+benchling,1
+bi системы,1
+bi – аналитика,1
+bi: visiology/microsoft powerbi,1
+bigquery,1
+bim,1
+binance smart chain,1
+binutils,1
+bitbucket/gitlab,1
+bitcoin,1
+bitrix 24,1
+ble,1
+blheli,1
+blockchain security,1
+blue prism,1
+blueprints,1
+boosting,1
+borland delphi,1
+bpms,1
+bsd,1
+bsp,1
+bugzilla,1
+bullet,1
+c / c ++,1
+c programming,1
+c#.net,1
+c++17 / с++ 20,1
+c1/cd,1
+cacheops,1
+cad,1
+calico,1
+campaign,1
+cd,1
+cdc solutions,1
+cgal,1
+channels,1
+chat-bot,1
+chatgpt api,1
+checkpoints,1
+chipscope,1
+chrome devtools protocol,1
+chrome-remote-interface,1
+cilium,1
+circleci,1
+citrix automation,1
+civil 3d,1
+classical ml,1
+claude2,1
+clean architectur,1
+cli,1
+clickhouse sass,1
+clojure,1
+cloud environment,1
+cloud native,1
+cloudcomputing,1
+cloudera,1
+cloudflare,1
+cluedin,1
+cmd,1
+code rewiew,1
+codereview,1
+computer vision engineer,1
+constract-3,1
+construct,1
+construct 2,1
+consumer goods,1
+continuous delivery,1
+control theory,1
+coreldraw,1
+cortex,1
+cortex-м,1
+coverage,1
+cplex,1
+cpu,1
+crestron,1
+cryptography,1
+csb,1
+css-in-js,1
+ctf,1
+cuav,1
+cube,1
+cv (opencv),1
+cv engineer,1
+cve,1
+cwl,1
+cython,1
+dapps,1
+dashboard,1
+dast,1
+data analytics,1
+data factory,1
+data governance,1
+data mesh,1
+data pipeline,1
+data tools,1
+database,1
+database administrator,1
+dataclasses,1
+datalake,1
+datasnap,1
+datavault,1
+dbs,1
+dbus,1
+debugging skills,1
+decision forests,1
+deepl,1
+deeplab,1
+dei,1
+delphix,1
+devicetree,1
+dialogflow,1
+digital visual fortran,1
+directx,1
+distributed systems,1
+django celery,1
+django drf,1
+django templates,1
+djangorestframework,1
+dlp,1
+dna sequencing,1
+dns,1
+doccer compose,1
+docke,1
+docker swarm,1
+docker/docker compose,1
+docker/openshift/k8s,1
+"doors, jama",1
+doxygen,1
+dpi,1
+dramatic,1
+drupal,1
+dynamic pricing,1
+edwh,1
+efficientnet,1
+elasticksearch,1
+electron,1
+elixir/otp,1
+elk stack,1
+elma,1
+emulator,1
+englishb2,1
+enum,1
+enzyme,1
+eos,1
+erd,1
+erd-диаграммы,1
+es9,1
+esim,1
+eslint,1
+etl framework,1
+etl informatica,1
+"etl: informatica, loginom, плюс7 формит",1
+eventdriven,1
+exasol,1
+excel,1
+express.js,1
+"express.js, typescript",1
+expresslrs,1
+extjs,1
+f#,1
+faiss,1
+falcon,1
+fanuc,1
+fastape,1
+fastapi (async),1
+fazzing,1
+fine bi,1
+finebi,1
+firebirdsql,1
+flash,1
+flashlight,1
+flink,1
+flowbite,1
+flyway,1
+fore,1
+framework,1
+frappe,1
+frappe framework,1
+freelpa,1
+frida,1
+frontend и backend разработка,1
+full scan,1
+full-stack,1
+fullstack разработка,1
+func contracts,1
+fx,1
+g++,1
+game developer,1
+gams,1
+gemini,1
+genserver,1
+geopandas,1
+geospark,1
+gigachat,1
+gigquery,1
+git (gitlab),1
+git flow,1
+git javascript typescript webpack gulp html/css rest react angular vue,1
+gitea,1
+gitflow,1
+gnu,1
+gnu c++,1
+gnu/linux,1
+go lang,1
+godot,1
+google big query,1
+google cloud platform ml,1
+google dialogflow,1
+google docs,1
+google looker bi,1
+google sheets,1
+google tag manager,1
+googleappscript,1
+gpio,1
+gpo,1
+gps,1
+graphana,1
+greendata,1
+gremlin,1
+grpc api,1
+gtk,1
+gulp,1
+haproxy,1
+healthcheck,1
+heroku,1
+high poly,1
+hitl,1
+hls,1
+hmi,1
+houdini,1
+hpc,1
+html css3,1
+html/css и анимация,1
+http api,1
+http rest,1
+http запросы,1
+i2c/spi,1
+iar,1
+ibm ilog,1
+ibm watson,1
+ibx,1
+icmp,1
+ida,1
+idf,1
+ids/ips,1
+iis,1
+il,1
+ila,1
+image stitching,1
+imagemagick,1
+images processing,1
+imu,1
+inav,1
+incisive,1
+informatica powerexchange,1
+information technology,1
+io-t,1
+iogramm,1
+ios sdk,1
+ip,1
+iptv,1
+iridium,1
+irq,1
+it-консалтинг,1
+itil,1
+j,1
+jango,1
+janusgraph,1
+java 1.8,1
+java card,1
+java core,1
+java database,1
+java se,1
+java spring,1
+java/scala,1
+javascript и typescript,1
+javascript.react,1
+jdbc,1
+jdbc postgresql,1
+jena,1
+jenkins / teamcity,1
+jfreechart,1
+jinja,1
+jmeter,1
+js vanilla,1
+js wrappers,1
+json-rpc,1
+juce,1
+jupiter notebook,1
+jupyterhub,1
+"jupyterhub, apache airflow",1
+jwt,1
+jython,1
+k-nn,1
+k3s,1
+"k8s, docker",1
+kaas,1
+kconfig,1
+kissat,1
+kodu,1
+kong,1
+kotlin с jetpack compose,1
+kramer,1
+kubeflow,1
+kuber,1
+kuber8s,1
+kuiper linux,1
+kuka,1
+kаfka,1
+large language model,1
+latex,1
+lbaas,1
+leadership skills,1
+libfuzzer,1
+librosa,1
+linux (at the basic level),1
+linux debian,1
+linux администрирование,1
+linux/unix,1
+liquid,1
+lmdb,1
+lodash,1
+loginom,1
+lora-like+diffusers,1
+low-code,1
+lowcode,1
+lstm,1
+lucene,1
+luigi,1
+lunix,1
+lustre,1
+"machine learning, ml",1
+macos,1
+mail server,1
+management studio,1
+maria db,1
+masterscada 4d,1
+match-3,1
+math/statistical analysis/cs background,1
+mavkit,1
+maximo,1
+mcitp,1
+mcs51,1
+mcu,1
+mdx,1
+merge requests,1
+mes,1
+mes-системы,1
+message broker,1
+metabase,1
+metabot,1
+metaspoit,1
+microblaze,1
+microcontrollers,1
+micronaut,1
+microservecies,1
+microsoft access,1
+microsoft activedirectory,1
+microsoft bot,1
+microsoft excel,1
+microsoft sql management studio,1
+microsoft visual studio,1
+microtik,1
+middle python developer,1
+mikrotik,1
+milp,1
+mining,1
+minlp,1
+mission planner,1
+misson planner,1
+mistral llms,1
+ml consultant,1
+ml engineer,1
+ml ops,1
+ml инфраструктура,1
+ml-модели,1
+ml/dl инструменты,1
+mle,1
+mlflow/dvc/clearml/etc,1
+mobile,1
+mobilenet,1
+mobx,1
+modbus rtu,1
+mongo,1
+mongoengine,1
+monq,1
+monq labs,1
+mql,1
+ms outlook,1
+ms sql integration services (ssis),1
+ms ssrs,1
+ms visual studio code,1
+ms windows,1
+msql,1
+mtproto,1
+mujoco,1
+mxnet,1
+mуsql,1
+navisworks,1
+nerf,1
+netbox,1
+networking,1
+neuronets,1
+next js,1
+nft,1
+no code,1
+no-sql,1
+nocodb,1
+npm,1
+nprinting,1
+ntlm,1
+nuclei,1
+nuke,1
+nunit,1
+nuxt.js,1
+oauth 2.0,1
+olap cube,1
+olap кубы,1
+ole db,1
+ollydbg,1
+oltp,1
+one script,1
+ontology,1
+oozie,1
+ooп,1
+open api,1
+open-sourse,1
+openai gymnasium,1
+opencv 3+,1
+openldap,1
+openmetadata,1
+openmp,1
+opennebula,1
+openproject,1
+openpyxl,1
+oracle 11g,1
+oracle db и/или postgresql и/или mysql,1
+oracle exadata,1
+oracle sql,1
+orm моделей django,1
+orаcle,1
+osint,1
+ospf,1
+ovirt,1
+p2p,1
+pam,1
+paramiko,1
+parsing,1
+patterns,1
+payments api,1
+pc,1
+pci,1
+pdf,1
+penetest,1
+pep8,1
+percona,1
+perforce,1
+pervasive sql,1
+petalinux,1
+pfsense,1
+php 7/8,1
+php8,1
+pika,1
+pillow,1
+pix,1
+pix robotics,1
+pix rpa,1
+pixel streaming,1
+pki,1
+playwright,1
+plotly dash,1
+plotlydash,1
+polars,1
+polkadot,1
+pon,1
+pony orm,1
+posgresql,1
+postfix,1
+postgre sql,1
+postresql,1
+postrgesql,1
+potsgress sql,1
+pow,1
+power designer,1
+power shell,1
+powerquery,1
+pra,1
+presale,1
+primo rpa,1
+product promotion,1
+project reactor,1
+prometeus,1
+prophet,1
+prototype js,1
+proxmox,1
+pubchem,1
+pulp,1
+pwa,1
+pyautogui,1
+pyhat,1
+pypy,1
+pyrogram,1
+pytes,1
+python 2.7,1
+python 3.10,1
+python 3.11,1
+python 3.7,1
+python 3.8,1
+python 3.8+,1
+python 3.x,1
+python data,1
+python unittest framework,1
+python из области ai,1
+python-библиотеки pydantic,1
+python3 (3.7 и выше),1
+python: pandas,1
+pythorch,1
+pywebview,1
+"qa ,devtools, postman, soap ui, jmeter, sql, testrail, test it, docker, gitlab, java, js, python, se",1
+qa automation,1
+qemu-kvm,1
+qgc,1
+qgcontrol,1
+qgroundcontrol,1
+qlik api,1
+"qliq,tableu",1
+qt / pyqt / pyside,1
+qt sdk,1
+qtest,1
+quality assurance,1
+quartus,1
+questa,1
+quik,1
+qwebkit,1
+qwik,1
+r&d,1
+rabbit mq,1
+radis,1
+radius,1
+rambitmq,1
+ran/o-ran,1
+raspberry,1
+ray,1
+rdkit,1
+rdsms,1
+react router,1
+react testing,1
+reactjs/ts,1
+realtime landscaping architect,1
+red hat linux,1
+redash,1
+redhat,1
+redshift,1
+registry,1
+remix,1
+render,1
+replication,1
+"requests, scrapy, numpy",1
+research and development,1
+resnet,1
+rest-api,1
+restful,1
+restfull api,1
+retrieval-augmented generation,1
+revenue management,1
+reverse,1
+revit,1
+rfid,1
+rigging,1
+roadrunner,1
+robin,1
+rocksdb,1
+rpc api,1
+rpm,1
+rs 232,1
+rs 485,1
+rs232/rs485,1
+rtc,1
+rtdm,1
+rtk,1
+rtsp,1
+salebot.pro,1
+salesbot,1
+salt,1
+saltstack,1
+sandbox/blueprint,1
+sap bo,1
+sap business objects,1
+sap businessobjects,1
+sap r/3,1
+scd,1
+schema,1
+schneider electric,1
+scikit learn,1
+scm,1
+scrappy,1
+scratch junior,1
+screen,1
+sdcc,1
+sdet,1
+sdl,1
+sdp,1
+sdr,1
+selemium,1
+selfhealing,1
+semantic/instance segmentation,1
+senior developer,1
+sequelize,1
+serverless framework,1
+sfb,1
+shardchain,1
+sherpa rpa,1
+shop script,1
+shopify,1
+shotgrid,1
+siemens,1
+sift,1
+signaltap,1
+simpy,1
+single-board computer (sbc),1
+sitl,1
+"skipy, json, xlwt, xlrd, pyspark",1
+sla,1
+sldc tools,1
+sli,1
+slo,1
+smart card,1
+smb,1
+snowflake,1
+soap ui,1
+soapui,1
+socket/http,1
+software engineer,1
+solidjs,1
+sony vegas,1
+spark streaming,1
+spark structured streaming,1
+speech recognition,1
+speech synthesis,1
+spiffworkflow,1
+spotfire,1
+spring,1
+spring boot 3,1
+sql (microsoft sql server),1
+sql developer,1
+sql заппросы,1
+sql: pl/sql и transact-sql,1
+sqlalchemy orm/core,1
+sqllite,1
+sqlmesh,1
+sqlзапросы,1
+sre-инженер,1
+ssl/tsl,1
+sso,1
+st,1
+statsmodels,1
+stm32/gd32/flagchip,1
+streaming,1
+stripe,1
+styled components,1
+subprocessing,1
+supervisor,1
+svg,1
+svm,1
+"svn, git",1
+swing,1
+symbolic execution,1
+sympy,1
+sysbios,1
+system design,1
+systemd,1
+syzkaller,1
+tableu,1
+tailwind css,1
+tcp,1
+teacher,1
+team lead java,1
+tech lead,1
+technical animation,1
+technical english,1
+telegram api,1
+telegram bot,1
+telegrambotapi,1
+telnetlib,1
+temporal,1
+test automation,1
+test data management,1
+test documentation,1
+test it,1
+testing framework,1
+testnet/mainnet,1
+text2sql,1
+the open network,1
+threat intelligence,1
+tia,1
+time series,1
+tinkercad,1
+tinymce,1
+tlm,1
+tls,1
+tms systems,1
+tmux,1
+transfer learning,1
+trending,1
+triton,1
+triton inference server,1
+triton server,1
+triton/tensorrt,1
+"ttp (tactics, techniques, procedures)",1
+tungsten fabriс,1
+typeorm,1
+"typescript,",1
+u-net,1
+udev,1
+ui kits,1
+uikit,1
+unet,1
+unified process,1
+unigine,1
+unigui,1
+unit тесты,1
+unitypro,1
+unreal engine 4/5,1
+upper-intermediate - английский язык,1
+urllib3,1
+user experience,1
+user interface,1
+valgrind,1
+vanilla js,1
+vb#,1
+"vb, java, c++, c#",1
+"vba, python, js, powershell",1
+vcs,1
+veeam backup&recovery,1
+vhdl/verilog,1
+victoria metrics,1
+vicuna,1
+virtual instrument software architecture (visa),1
+visio,1
+visualbasic,1
+visualstudio,1
+vite,1
+vivox,1
+vkontakte api,1
+vlan,1
+vmware vsphere,1
+vue 3,1
+vue.js+vuex,1
+vue3,1
+vuetify,1
+vuex,1
+vuforia,1
+vulkan,1
+warehouse management,1
+web debugging,1
+web development,1
+web front-end,1
+webservers,1
+websockets aws,1
+win32,1
+windows 10,1
+windows 7,1
+windows server,1
+winforms,1
+wiren board,1
+wms,1
+"word, excel, power point",1
+wsus,1
+x64dbg,1
+xcode,1
+xmpp,1
+xsd,1
+yaml,1
+yandex cloud platform,1
+yandex s3,1
+yandex smart captcha,1
+yandex tracker,1
+yandextracker,1
+yang,1
+yml),1
+yolov8,1
+z-wave,1
+zbrush,1
+zdns,1
+zend,1
+zephyr,1
+zgrab,1
+zmap,1
+аsyncio,1
+авиация,1
+автоматизация бизнес-процессов,1
+автоматизация продаж,1
+автоматизация склада,1
+автопилот,1
+автопилотирование,1
+администрирование linux,1
+администрирование баз данных,1
+администрирование сайта,1
+администрирование серверов,1
+аккуратность,1
+активные продажи,1
+актуарная математика,1
+актуарные модели,1
+алгебра,1
+алгоритмы цифровой обработки сигналов,1
+анализ изображений,1
+анализ тестирования,1
+аналитика киберугроз tip,1
+аналитические системы,1
+английский язык — b1 — средний,1
+антенны,1
+аргументация,1
+архитектор,1
+архитектура предприятий,1
+асв,1
+аскон,1
+ассемблер,1
+аудит безопасности,1
+база данных: olap,1
+базовые знания html и css,1
+базовые знания сетевых протоколов (модель osi) и цифровых интерфейсов,1
+базовые навыки devops-инженера,1
+байесовская статистика,1
+беспроводные системы связи,1
+беттинг,1
+"библиотеки и фреймворки (tensorflow, keras)",1
+"библиотеки и фреймворки (tensorflow, python, c++, keras)",1
+бизнес-аналитика,1
+бизнес-информатика,1
+биллинговые системы,1
+бла,1
+блочная верстка,1
+большие языковые модели,1
+бот,1
+брокеры сообщений,1
+букмекеры,1
+бухгалтерия,1
+быстрое обучение,1
+бэкенд,1
+бэкенд разработчки,1
+веб-сервер,1
+вебхуки,1
+векторная графика,1
+взаимодействие с заказчиком,1
+видео аналитика,1
+видеомонтаж,1
+видеонаблюдение,1
+визуализация,1
+виртуализация,1
+внимательность,1
+встроенное по,1
+выполнение поставленных задач,1
+высокая ответственность,1
+высокая скорость печати,1
+высоконагруженные сисемы,1
+высоконагруженные системы,1
+высокоскоростные цап,1
+высшее техническое образование,1
+выявление аномалий,1
+галактика,1
+геометрия,1
+гибкий график,1
+гибкость,1
+глушение сотовой связи,1
+горутины,1
+готовность к командировкам,1
+гуглтаблица,1
+декомпозиция задач,1
+доброжелательность,1
+дотошнсоть,1
+думать,1
+желание работать и зарабатывать,1
+желание расти и развиваться,1
+желание учиться,1
+зенит,1
+знание autocad,1
+знание иностранных языков,1
+знание методов машинного обучения,1
+знание ооп,1
+знание основ любого языка hdl,1
+знание основ схемотехники,1
+знание скриптовых языков,1
+знание языка с++,1
+знание языка си,1
+знание языков,1
+знание языков программирования (желательно),1
+"знание языков программирования ld, fbd, sfc",1
+знание языков с и с++,1
+знания в области сетевых технологий,1
+иб,1
+игры,1
+измерительные приборы,1
+инжиниринг,1
+интеграции,1
+интеграционные тесты,1
+интеграция,1
+интеграция cms,1
+интеграция моделей,1
+интеграция программных модулей,1
+интеграция с api,1
+интеграция финансовых служб,1
+"интеграция фискальных регистраторов, банковских терминалов и весов",1
+интерпретация данных,1
+инфографика,1
+инфраструктура,1
+испанский,1
+исправление багов,1
+исследования в разработке по,1
+исходный код,1
+ит-инфраструктура,1
+качество данных,1
+кибербезопасность,1
+клиентоориентированность,1
+клуб программистов,1
+колоночные субд,1
+"коммуникабельность, ответственность",1
+коммуникативность,1
+компиляторы,1
+конференции,1
+конфигурирование windows 10,1
+критическое мышление,1
+лидерские качества,1
+лидерство,1
+лингвист,1
+логист,1
+маркетинг услуг,1
+маркетплейсы,1
+маршрутизация динамическая,1
+маршрутизация статическая,1
+математика/mathematical,1
+математическая оптимизация,1
+менеджер проектов,1
+менторство,1
+методология тестирования,1
+методы ml,1
+микроэлектроника,1
+многопоточное по,1
+многопоточные приложения,1
+мобильность,1
+моделирование,1
+моделирование бизнес процессов,1
+моделирование жизненных процессов,1
+моделирование процессов,1
+мотивированность на результат обучения,1
+моушн-дизайн,1
+мсфо,1
+мэк 611-31-3,1
+мэк 61131,1
+навигационные алгоритмы,1
+навыки чтения и понимания электрических схем,1
+написание кода,1
+написание сценариев,1
+написание тз,1
+настройка vps/vds серверов,1
+настройка производительности,1
+настройка серверов apache,1
+негативное тестирование,1
+нейронщик,1
+нелинейное программирование,1
+оozie,1
+облачные сервисы и платформы,1
+обработка видео,1
+обучение детей,1
+обучение программированию,1
+обфускация кода,1
+обязательность,1
+операционные системы gnu/linux,1
+описание бизнес-процессов,1
+оптимизации алгоритмов,1
+оптимизация алгоритма,1
+оптимизация бизнес-процессов,1
+оптимизация производительности кода,1
+опыт использования rtos,1
+опыт использования симметричного (des/aes) и ассиметричного (rsa) шифрования,1
+опыт преподавания,1
+опыт работы в программировании,1
+опыт работы с postgresql,1
+опыт разработки парсеров,1
+"опыт тестирования сложных ip-ядер (pcie, ddr, 10ge)",1
+организационные навыки,1
+организация рабочего процесса,1
+оркестрация,1
+ос linux,1
+осрв freertos,1
+ответсвенность,1
+ответственное отношение к работе,1
+отладка,1
+отладка и профилирование сетевого кода,1
+офис,1
+параллельное обучение,1
+парсинг данных,1
+педагогическая психология,1
+переговоры,1
+перфекционизм,1
+печатные платы,1
+платформа роботизации,1
+по,1
+по встраиваемых систем,1
+подработка,1
+подтверждающее тестирование,1
+поиск ресурсов,1
+полетный контроллер,1
+"понимание принципов ооп, асинхронного программирования",1
+порядочность,1
+постановка задач,1
+предиктивная аналитика,1
+предобработка данных,1
+приборостроение,1
+приемочное тестирование,1
+прикладной опыт в веб-разработке,1
+прикладной опыт в областях iot и робототехника,1
+принципы многопоточности,1
+проактивное мышление,1
+проведение тестирование,1
+программирование алгоритмов,1
+программирование плк,1
+программная документация,1
+программное обеспечение,1
+программный код,1
+продвинутый пользователь пк,1
+проектирование антенн,1
+проектирование баз данных,1
+проектирование витрин данных,1
+проектирование инженерных систем,1
+проектировании архитектуры данных,1
+проектная деятельность,1
+производственное тестирование,1
+производство пусконаладочных работ,1
+промышленная разработка c++,1
+протоколирование,1
+работа с flash-памятью,1
+работа с listen и dedicated серверами,1
+работа с биржами,1
+работа с документами,1
+работа с клиентами,1
+работа с трекинговой системой,1
+работать,1
+радиосигналы,1
+радиотехника,1
+радиофизика,1
+радиоэлектроник,1
+разработка backend-a сайтов,1
+разработка crm,1
+разработка erp,1
+разработка бизнес-требований,1
+разработка витрин данных,1
+разработка и доработка существующего по,1
+разработка и поддержание одностраничных приложений,1
+разработка компиляторов,1
+разработка моделей,1
+разработка модулей ядра linux,1
+разработка нейронных сетей,1
+разработка платформы клиент,1
+разработка под linux,1
+разработка пользовательских интерфейсов,1
+разработка приложений,1
+разработка приложений обработки аналоговых и цифровых сигналов,1
+разработка программ для микроконтроллеров,1
+разработка программного кода,1
+разработка программного обеспечения,1
+разработка распределенных высоконагруженных серверов,1
+разработка сервисов битрикс,1
+разработка тестовых сценариев,1
+разработка требований к качеству,1
+разработка трейд-маркетинговой стратегии,1
+разработка функциональных требований,1
+разработка хранилища данных,1
+разработка чат-ботов,1
+разработка электрических схем,1
+разработки встраиваемого по мк,1
+разработчик внутренних проектов,1
+разработчик игр,1
+разработчик на c/c++/python,1
+распределенное обучение,1
+распределенные вычисления,1
+рассудительность,1
+растровая графика,1
+реверс-инжиниринг,1
+регрессионный анализ,1
+рекомендательные системы,1
+решение нестандартных задач,1
+решение проблем,1
+розничная торговля,1
+рэа,1
+"с интерфейсами spi, i2c, usb. uart. gpio",1
+с++11,1
+с++17,1
+с/с++14,1
+сonan,1
+самоконтроль,1
+самоорганизация,1
+самоорганизованность,1
+связь,1
+семантическая верстка,1
+серверное оборудование,1
+сессионная аналитика,1
+сетевые информационные технологии,1
+"сетевые протоколы (websockets, rest api)",1
+сети,1
+сети передачи данных,1
+системы контроля версий,1
+системы технического зрения,1
+системы управления,1
+скад++,1
+складская логистика,1
+скрипт,1
+скс,1
+скуд,1
+сложные алгоритмы,1
+соблюдение сроков,1
+создание анимаций,1
+создание игр,1
+создание компьютнрных игр,1
+сопровождение клиентов,1
+составление тз,1
+способность анализировать проблемы,1
+спутниковая навигация,1
+спутниковая связь,1
+срк,1
+стабильность,1
+ставки на спорт,1
+статико-динамический анализатор,1
+стратегическое планирование,1
+стремление к профессиональному развитию,1
+стремление к профессиональному росту,1
+стресс-тестирование,1
+структуры данных и алгоритмы,1
+структуры и алгоритмы обработки данных,1
+студийная фотосъемка,1
+субд ms sql,1
+субд postgresql,1
+схемотехника,1
+табличная верстка,1
+тайм-менеджмент,1
+телеграм-бот,1
+телекоммуникации,1
+терпеливость,1
+тестирование api,1
+тестирование мобильных игр,1
+тестирование по тест-кейсам,1
+тестировка,1
+технический английский язык,1
+технический английский язык (в1),1
+типографика,1
+торговля,1
+торговый маркетинг,1
+транспортная атоматизация,1
+удаленно,1
+умение адаптироваться,1
+умение анализировать,1
+умение писать агрегированные запросы,1
+умение программировать панели оператора,1
+умение работать с измерительной аппаратурой,1
+умение работать с клиентами,1
+умение работать с людьми,1
+управление командой разработки,1
+управление офисами компании,1
+управленческие навыки,1
+учитель информатики,1
+фанатизм к написанию кода,1
+финансовые алгоритмы,1
+фотография,1
+французский язык,1
+"функциональное, регрессионное, нагрузочное тестирование",1
+хорошее чувство юмора,1
+цап,1
+целеполагание,1
+цифровая схемотехника,1
+цифровая трансформация,1
+цифровизация,1
+чат-боты,1
+численное моделирование,1
+читать техническую литературу на английском языке,1
+чтение английской документации,1
+чтение технической документации,1
+чтение электрических схем,1
+эвм,1
+эксплуатационные документы,1
+электронный документооборот,1
+эмоциональная устойчивость,1
+энтузиазм,1
+юнит- тестирование,1
+язык c,1
+яндекс.маркет,1
+яндекс.метрика,1
+яндекс.облако,1
+​​работа с базами данных,1
+• django,1

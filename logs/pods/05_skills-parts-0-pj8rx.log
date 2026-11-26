@@ -1,0 +1,13 @@
+Под: skills-parts-0-pj8rx | узел: docker-desktop | namespace: hh
+Заявки (requests): cpu=1000m, memory=112 МиБ | пределы (limits): cpu=1000m, memory=112 МиБ
+cgroup контейнера: memory.max = 117,440,512 байт = 112.0 МиБ; cpu.max = 1 ядра (100000 100000)
+Источник: http://rustfs.hh-storage.svc.cluster.local:9000/hh-lake/raw/it_vacancies_2024.csv (847,619,384 байт)
+Часть 0 из 8: байты [0, 105,952,423) — 101.0 МиБ
+Строк данных: 28,564; вакансий варианта: 794; с навыками: 700
+  k=1: уникальных      882 | сумма частот     4,960
+  k=2: уникальных    9,971 | сумма частот    21,034
+  k=3: уникальных   51,408 | сумма частот    74,457
+Сохранено: s3://hh-lake/k8s/parts/indexed/part-00.json.gz (267,122 байт)
+Время части: 3.40 с
+Пик памяти контейнера (memory.peak): 86,142,976 байт = 82.2 МиБ
+memory.events: high=0 max=0 oom=0 oom_kill=0

@@ -1,0 +1,81 @@
+Сценарий storage | 2026-11-26 16:58:08 | журнал logs/04_storage.txt
+
+> kubectl apply -f k8s/00-namespaces.yaml
+namespace/hh unchanged
+namespace/hh-storage unchanged
+namespace/hh-quota unchanged
+secret/s3-credentials configured
+secret/s3-credentials configured
+secret/s3-credentials configured
+
+> kubectl apply -f k8s/20-rustfs.yaml
+priorityclass.scheduling.k8s.io/hh-storage created
+service/rustfs created
+statefulset.apps/rustfs created
+
+> kubectl rollout status statefulset/rustfs -n hh-storage --timeout=300s
+Waiting for 1 pods to be ready...
+partitioned roll out complete: 1 new pods have been updated...
+
+> kubectl get pods,pvc,svc -n hh-storage -o wide
+NAME           READY   STATUS    RESTARTS   AGE   IP           NODE             NOMINATED NODE   READINESS GATES
+pod/rustfs-0   1/1     Running   0          2s    10.1.0.178   docker-desktop   <none>           <none>
+
+NAME                                   STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE   VOLUMEMODE
+persistentvolumeclaim/disk1-rustfs-0   Bound    pvc-34789190-3514-4b02-809b-2a344cd298b5   4Gi        RWO            hostpath       <unset>                 2s    Filesystem
+persistentvolumeclaim/disk2-rustfs-0   Bound    pvc-7b03d5af-6744-47cc-b37c-c03a08317c2e   4Gi        RWO            hostpath       <unset>                 2s    Filesystem
+persistentvolumeclaim/disk3-rustfs-0   Bound    pvc-6d48e553-40a3-436c-95a3-d9b341d63956   4Gi        RWO            hostpath       <unset>                 2s    Filesystem
+persistentvolumeclaim/disk4-rustfs-0   Bound    pvc-3f3dd7fd-0b2e-4e0d-8316-95754044b871   4Gi        RWO            hostpath       <unset>                 2s    Filesystem
+
+NAME             TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)             AGE   SELECTOR
+service/rustfs   ClusterIP   10.107.23.70   <none>        9000/TCP,9001/TCP   2s    app=rustfs
+
+> kubectl apply -f k8s/21-job-migrate.yaml
+job.batch/s3-migrate created
+
+[наблюдение за подами: namespace hh, Job s3-migrate]
+  [+   2.9 с] s3-migrate-w78p5               Pending     ContainerCreating
+  [+   4.6 с] s3-migrate-w78p5               Running     
+  [+  72.6 с] s3-migrate-w78p5               Running     Completed, код 0
+  [+  73.5 с] s3-migrate-w78p5               Succeeded   Completed, код 0
+  [+  74.5 с] Job s3-migrate: Complete (CompletionsReached); succeeded=1 failed=0
+
+[вывод контейнера s3-migrate-w78p5]
+Под: s3-migrate-w78p5 | узел: docker-desktop | namespace: hh
+Заявки (requests): cpu=1000m, memory=512 МиБ | пределы (limits): cpu=1000m, memory=1024 МиБ
+cgroup контейнера: memory.max = 1,073,741,824 байт = 1,024.0 МиБ; cpu.max = 1 ядра (100000 100000)
+Источник: http://host.docker.internal:9000 | приёмник: http://rustfs.hh-storage.svc.cluster.local:9000 | бакет: hh-lake
+Бакет hh-lake в кластере создан
+  raw/it_vacancies_2024.csv: 847,619,384 байт за 64.3 с (12.6 MiB/с), sha256=303db922b541e444..., размер и хеш совпадают: True
+  results/k8s_measure/k1_skills.csv: 63,454 байт за 0.0 с (2.2 MiB/с), sha256=aa7eebb3ff6ee8d3..., размер и хеш совпадают: True
+  results/k8s_measure/k2_pairs.csv: 1,617,494 байт за 0.2 с (9.6 MiB/с), sha256=6ced941f347403d0..., размер и хеш совпадают: True
+  results/k8s_measure/k3_triples.csv: 15,391,178 байт за 1.3 с (11.5 MiB/с), sha256=35c6395ca8a829d6..., размер и хеш совпадают: True
+  results/k8s_measure/summary.json: 719 байт за 0.0 с (0.0 MiB/с), sha256=167513c4499c32c6..., размер и хеш совпадают: True
+  results/k8s_single/k1_skills.csv: 63,454 байт за 0.0 с (2.5 MiB/с), sha256=aa7eebb3ff6ee8d3..., размер и хеш совпадают: True
+  results/k8s_single/k2_pairs.csv: 1,617,494 байт за 0.2 с (9.9 MiB/с), sha256=6ced941f347403d0..., размер и хеш совпадают: True
+  results/k8s_single/k3_triples.csv: 15,391,178 байт за 1.3 с (11.4 MiB/с), sha256=35c6395ca8a829d6..., размер и хеш совпадают: True
+  results/k8s_single/summary.json: 718 байт за 0.0 с (0.0 MiB/с), sha256=044e4e1398769d06..., размер и хеш совпадают: True
+Перенос занял 67.3 с
+
+Содержимое бакета hh-lake в кластере:
+     847,619,384  raw/it_vacancies_2024.csv
+          63,454  results/k8s_measure/k1_skills.csv
+       1,617,494  results/k8s_measure/k2_pairs.csv
+      15,391,178  results/k8s_measure/k3_triples.csv
+             719  results/k8s_measure/summary.json
+          63,454  results/k8s_single/k1_skills.csv
+       1,617,494  results/k8s_single/k2_pairs.csv
+      15,391,178  results/k8s_single/k3_triples.csv
+             718  results/k8s_single/summary.json
+Пик памяти контейнера (memory.peak): 126,038,016 байт = 120.2 МиБ
+memory.events: high=0 max=0 oom=0 oom_kill=0
+
+Занятость четырёх дисков RustFS в кластере (EC:2 — данные и чётность поровну):
+
+> kubectl exec -n hh-storage rustfs-0 -- sh -c 'du -sh /data/disk*'
+421M	/data/disk1
+421M	/data/disk2
+421M	/data/disk3
+421M	/data/disk4
+
+Сценарий завершён за 75.1 с

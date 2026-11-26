@@ -1,0 +1,60 @@
+Под: skills-measure-wf85l | узел: docker-desktop | namespace: hh
+Заявки (requests): cpu=2000m, memory=512 МиБ | пределы (limits): cpu=2000m, memory=не задан
+cgroup контейнера: memory.max = без предела (max); cpu.max = 2 ядра (200000 100000)
+Команда: python src/mapreduce.py --engine-name k8s_measure --workers 2
+
+MapReduce | вариант 2: Программист, разработчик на Python
+Источник: s3://hh-lake/raw/it_vacancies_2024.csv (847,619,384 байт)
+Сплитов: 26 по 32 МиБ | мапперов: 2 | редьюсеров: 4
+
+[map]
+  завершено мапперов: 26/26 за 43.47 с; отказов: 0
+  прочитано из S3: 849,257,809 байт; строк данных: 229,388; разобрано CSV: 229,388
+
+[shuffle + reduce]
+  редьюсер 0: ключей k1=784 k2=12,635 k3=89,146
+  редьюсер 1: ключей k1=762 k2=12,706 k3=88,673
+  редьюсер 2: ключей k1=749 k2=12,679 k3=88,999
+  редьюсер 3: ключей k1=757 k2=12,645 k3=89,427
+  shuffle+reduce: 0.53 с
+
+[результат]
+  вакансий варианта: 7,545; из них с навыками: 6,637
+  k=1: уникальных     3,052 | сумма частот     48,857
+  k=2: уникальных    50,665 | сумма частот    223,836
+  k=3: уникальных   356,245 | сумма частот    896,960
+  контрольный sha256: 5354f749b1a6f90370ab5df1c7cabf0d1d134c24a8e39b8490bd8eeefa9d98a8
+  топ-3 k=1: python (6508), postgresql (2138), sql (2005)
+  топ-3 k=2: postgresql + python (2097), python + sql (1988), git + python (1790)
+  топ-3 k=3: git + postgresql + python (742), postgresql + python + sql (727), git + linux + python (702)
+
+[запись результатов в хранилище]
+  s3://hh-lake/results/k8s_measure/k1_skills.csv          3,052 строк,       63,454 байт
+  s3://hh-lake/results/k8s_measure/k2_pairs.csv          50,665 строк,    1,617,494 байт
+  s3://hh-lake/results/k8s_measure/k3_triples.csv       356,245 строк,   15,391,178 байт
+  s3://hh-lake/results/k8s_measure/summary.json
+  запись: 2.42 с
+
+Итого: 47.48 с
+
+[ресурсы пода]
+Код завершения расчёта: 0; время в контейнере: 47.7 с
+Пик памяти контейнера (memory.peak): 431,587,328 байт = 411.6 МиБ
+memory.events: high=0 max=0 oom=0 oom_kill=0
+
+Сверка с ДЗ-3 (топ-10 пар навыков):
+   №  пара навыков                        k8s   ДЗ-3  совпадает
+   1  postgresql + python                2097   2097  да
+   2  python + sql                       1988   1988  да
+   3  git + python                       1790   1790  да
+   4  linux + python                     1592   1592  да
+   5  docker + python                    1244   1244  да
+   6  django framework + python           915    915  да
+   7  git + postgresql                    761    761  да
+   8  javascript + python                 741    741  да
+   9  c++ + python                        734    734  да
+  10  postgresql + sql                    734    734  да
+  совпало строк: 10 из 10
+  sha256 k8s : 5354f749b1a6f90370ab5df1c7cabf0d1d134c24a8e39b8490bd8eeefa9d98a8
+  sha256 ДЗ-3: 5354f749b1a6f90370ab5df1c7cabf0d1d134c24a8e39b8490bd8eeefa9d98a8
+  ИТОГ: топ-10 и sha256 совпадают с ДЗ-3

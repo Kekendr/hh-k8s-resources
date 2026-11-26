@@ -1,0 +1,88 @@
+Сценарий cpu-wait | 2026-11-26 17:02:43 | журнал logs/06_cpu_wait.txt
+
+Узел docker-desktop: allocatable cpu=12, memory=16159500Ki; уже заявлено подами: 1850m; свободно: 10150m
+
+> kubectl apply -f k8s/30-job-cpu-wait.yaml
+job.batch/skills-cpu-wait created
+
+[наблюдение за подами: namespace hh, Job skills-cpu-wait]
+  [+   0.9 с] skills-cpu-wait-0-f2x2z        Pending     ContainerCreating
+  [+   0.9 с] skills-cpu-wait-1-tczdt        Pending     ContainerCreating
+  [+   0.9 с] skills-cpu-wait-2-njr6j        Pending     ContainerCreating
+  [+   0.9 с] skills-cpu-wait-3-x6fxl        Pending     Unschedulable: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+  [+   0.9 с] skills-cpu-wait-4-btg8d        Pending     Unschedulable: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+  [+   0.9 с] skills-cpu-wait-5-z4xkd        Pending     Unschedulable: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+  [+   0.9 с] skills-cpu-wait-6-684kx        Pending     Unschedulable: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+  [+   0.9 с] skills-cpu-wait-7-d9xg2        Pending     Unschedulable: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+  [+   1.1 с] ждут ядер (Unschedulable): 5
+
+> kubectl get pods -n hh -l job-name=skills-cpu-wait -o wide
+NAME                      READY   STATUS              RESTARTS   AGE   IP       NODE             NOMINATED NODE   READINESS GATES
+skills-cpu-wait-0-f2x2z   0/1     ContainerCreating   0          1s    <none>   docker-desktop   <none>           <none>
+skills-cpu-wait-1-tczdt   0/1     ContainerCreating   0          1s    <none>   docker-desktop   <none>           <none>
+skills-cpu-wait-2-njr6j   0/1     ContainerCreating   0          1s    <none>   docker-desktop   <none>           <none>
+skills-cpu-wait-3-x6fxl   0/1     Pending             0          1s    <none>   <none>           <none>           <none>
+skills-cpu-wait-4-btg8d   0/1     Pending             0          1s    <none>   <none>           <none>           <none>
+skills-cpu-wait-5-z4xkd   0/1     Pending             0          1s    <none>   <none>           <none>           <none>
+skills-cpu-wait-6-684kx   0/1     Pending             0          1s    <none>   <none>           <none>           <none>
+skills-cpu-wait-7-d9xg2   0/1     Pending             0          1s    <none>   <none>           <none>           <none>
+  [+   6.0 с] skills-cpu-wait-0-f2x2z        Running     
+  [+   6.9 с] skills-cpu-wait-0-f2x2z        Running     Completed, код 0
+  [+   6.9 с] skills-cpu-wait-1-tczdt        Running     
+  [+   6.9 с] skills-cpu-wait-2-njr6j        Running     Completed, код 0
+  [+   7.8 с] skills-cpu-wait-1-tczdt        Running     Completed, код 0
+  [+   8.7 с] skills-cpu-wait-0-f2x2z        Succeeded   Completed, код 0
+  [+   8.7 с] skills-cpu-wait-2-njr6j        Succeeded   Completed, код 0
+  [+   8.7 с] skills-cpu-wait-3-x6fxl        Pending     ContainerCreating
+  [+   8.7 с] skills-cpu-wait-4-btg8d        Pending     ContainerCreating
+  [+   9.6 с] skills-cpu-wait-1-tczdt        Succeeded   Completed, код 0
+  [+   9.6 с] skills-cpu-wait-6-684kx        Pending     ContainerCreating
+  [+  15.8 с] skills-cpu-wait-3-x6fxl        Running     
+  [+  15.8 с] skills-cpu-wait-4-btg8d        Running     
+  [+  15.8 с] skills-cpu-wait-6-684kx        Running     
+  [+  16.6 с] skills-cpu-wait-3-x6fxl        Running     Completed, код 0
+  [+  17.5 с] skills-cpu-wait-6-684kx        Running     Completed, код 0
+  [+  18.4 с] skills-cpu-wait-3-x6fxl        Succeeded   Completed, код 0
+  [+  18.4 с] skills-cpu-wait-4-btg8d        Running     Completed, код 0
+  [+  18.4 с] skills-cpu-wait-5-z4xkd        Pending     ContainerCreating
+  [+  18.4 с] skills-cpu-wait-6-684kx        Succeeded   Completed, код 0
+  [+  18.4 с] skills-cpu-wait-7-d9xg2        Pending     ContainerCreating
+  [+  21.5 с] skills-cpu-wait-4-btg8d        Succeeded   Completed, код 0
+  [+  21.5 с] skills-cpu-wait-7-d9xg2        Running     
+  [+  22.4 с] skills-cpu-wait-5-z4xkd        Running     Completed, код 0
+  [+  24.1 с] skills-cpu-wait-5-z4xkd        Succeeded   Completed, код 0
+  [+  24.1 с] skills-cpu-wait-7-d9xg2        Running     Completed, код 0
+  [+  24.9 с] skills-cpu-wait-7-d9xg2        Succeeded   Completed, код 0
+  [+  26.0 с] Job skills-cpu-wait: Complete (CompletionsReached); succeeded=8 failed=0
+
+[события Kubernetes в namespace hh]
+  [+   0.7 с] Normal  Scheduled            Pod/skills-cpu-wait-0-f2x2z: Successfully assigned hh/skills-cpu-wait-0-f2x2z to docker-desktop
+  [+   0.7 с] Warning FailedScheduling     Pod/skills-cpu-wait-3-x6fxl: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+  [+   0.7 с] Warning FailedScheduling     Pod/skills-cpu-wait-4-btg8d: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+  [+   0.7 с] Warning FailedScheduling     Pod/skills-cpu-wait-6-684kx: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+  [+   0.7 с] Warning FailedScheduling     Pod/skills-cpu-wait-5-z4xkd: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+  [+   0.7 с] Normal  Scheduled            Pod/skills-cpu-wait-1-tczdt: Successfully assigned hh/skills-cpu-wait-1-tczdt to docker-desktop
+  [+   0.7 с] Normal  Scheduled            Pod/skills-cpu-wait-2-njr6j: Successfully assigned hh/skills-cpu-wait-2-njr6j to docker-desktop
+  [+   0.8 с] Warning FailedScheduling     Pod/skills-cpu-wait-7-d9xg2: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+  [+   8.2 с] Warning FailedScheduling     Pod/skills-cpu-wait-4-btg8d: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+  [+   8.2 с] Warning FailedScheduling     Pod/skills-cpu-wait-6-684kx: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod. (x2)
+  [+   8.2 с] Warning FailedScheduling     Pod/skills-cpu-wait-5-z4xkd: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod. (x2)
+  [+   8.2 с] Warning FailedScheduling     Pod/skills-cpu-wait-7-d9xg2: 0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod. (x2)
+  [+   8.2 с] Normal  Scheduled            Pod/skills-cpu-wait-3-x6fxl: Successfully assigned hh/skills-cpu-wait-3-x6fxl to docker-desktop
+  [+   8.2 с] Normal  Scheduled            Pod/skills-cpu-wait-4-btg8d: Successfully assigned hh/skills-cpu-wait-4-btg8d to docker-desktop
+  [+   9.3 с] Normal  Scheduled            Pod/skills-cpu-wait-6-684kx: Successfully assigned hh/skills-cpu-wait-6-684kx to docker-desktop
+  [+  18.2 с] Normal  Scheduled            Pod/skills-cpu-wait-5-z4xkd: Successfully assigned hh/skills-cpu-wait-5-z4xkd to docker-desktop
+  [+  18.2 с] Normal  Scheduled            Pod/skills-cpu-wait-7-d9xg2: Successfully assigned hh/skills-cpu-wait-7-d9xg2 to docker-desktop
+
+[ожидание назначения на узел]
+  под                               создан  назначен  ждал, с
+  skills-cpu-wait-0-f2x2z        +  -0.0 с +  -0.0 с        0
+  skills-cpu-wait-1-tczdt        +  -0.0 с +  -0.0 с        0
+  skills-cpu-wait-2-njr6j        +  -0.0 с +  -0.0 с        0
+  skills-cpu-wait-3-x6fxl        +  -0.0 с +   8.0 с        8
+  skills-cpu-wait-4-btg8d        +  -0.0 с +   8.0 с        8
+  skills-cpu-wait-5-z4xkd        +  -0.0 с +  18.0 с       18
+  skills-cpu-wait-6-684kx        +  -0.0 с +   9.0 с        9
+  skills-cpu-wait-7-d9xg2        +  -0.0 с +  18.0 с       18
+
+Сценарий завершён за 28.1 с

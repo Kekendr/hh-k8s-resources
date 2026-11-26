@@ -1,0 +1,42 @@
+# Шаг 2г. Объединение 8 частей и сверка топ-10 пар и sha256 с ДЗ-3.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: skills-reduce
+  namespace: hh
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels:
+        app: hh-skills
+        run: indexed
+    spec:
+      restartPolicy: Never
+      terminationGracePeriodSeconds: 5
+      containers:
+      - name: skills
+        image: hh-skills:1.0
+        imagePullPolicy: Never
+        command: ["python", "src/k8s_reduce.py"]
+        env:
+        - {name: S3_ENDPOINT, value: "http://rustfs.hh-storage.svc.cluster.local:9000"}
+        - {name: PARTS, value: "8"}
+        - {name: RUN_ID, value: "indexed"}
+        - {name: ENGINE, value: "k8s_indexed"}
+        - {name: S3_ACCESS_KEY, valueFrom: {secretKeyRef: {name: s3-credentials, key: S3_ACCESS_KEY}}}
+        - {name: S3_SECRET_KEY, valueFrom: {secretKeyRef: {name: s3-credentials, key: S3_SECRET_KEY}}}
+        - {name: POD_NAME, valueFrom: {fieldRef: {fieldPath: metadata.name}}}
+        - {name: POD_NAMESPACE, valueFrom: {fieldRef: {fieldPath: metadata.namespace}}}
+        - {name: NODE_NAME, valueFrom: {fieldRef: {fieldPath: spec.nodeName}}}
+        - {name: REQ_CPU_MILLI, valueFrom: {resourceFieldRef: {containerName: skills, resource: requests.cpu, divisor: 1m}}}
+        - {name: REQ_MEM_MIB, valueFrom: {resourceFieldRef: {containerName: skills, resource: requests.memory, divisor: 1Mi}}}
+        - {name: LIM_CPU_MILLI, valueFrom: {resourceFieldRef: {containerName: skills, resource: limits.cpu, divisor: 1m}}}
+        - {name: LIM_MEM_MIB, valueFrom: {resourceFieldRef: {containerName: skills, resource: limits.memory, divisor: 1Mi}}}
+        resources:
+          requests:
+            cpu: "1"
+            memory: 368Mi
+          limits:
+            cpu: "1"
+            memory: 368Mi

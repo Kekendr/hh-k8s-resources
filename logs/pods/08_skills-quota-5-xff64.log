@@ -1,0 +1,13 @@
+Под: skills-quota-5-xff64 | узел: docker-desktop | namespace: hh-quota
+Заявки (requests): cpu=1000m, memory=112 МиБ | пределы (limits): cpu=1000m, memory=112 МиБ
+cgroup контейнера: memory.max = 117,440,512 байт = 112.0 МиБ; cpu.max = 1 ядра (100000 100000)
+Источник: http://rustfs.hh-storage.svc.cluster.local:9000/hh-lake/raw/it_vacancies_2024.csv (847,619,384 байт)
+Часть 5 из 8: байты [529,762,115, 635,714,538) — 101.0 МиБ
+Строк данных: 28,444; вакансий варианта: 938; с навыками: 852
+  k=1: уникальных    1,001 | сумма частот     6,398
+  k=2: уникальных   13,345 | сумма частот    30,009
+  k=3: уникальных   85,900 | сумма частот   128,248
+Сохранено: s3://hh-lake/k8s/parts/quota/part-05.json.gz (405,699 байт)
+Время части: 2.55 с
+Пик памяти контейнера (memory.peak): 90,832,896 байт = 86.6 МиБ
+memory.events: high=0 max=0 oom=0 oom_kill=0

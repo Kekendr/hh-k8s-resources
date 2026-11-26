@@ -1,0 +1,85 @@
+# Шаг 2а. Хранилище S3 из ДЗ-2 внутри кластера: RustFS 1.0.1 на четырёх томах-дисках.
+# Как и в ДЗ-2, четыре диска одного сервера дают стирающее кодирование EC:2 (2 данных + 2 чётности).
+# Тома выдаёт StorageClass hostpath Docker Desktop; все они на одном физическом диске, поэтому
+# нужна RUSTFS_UNSAFE_BYPASS_DISK_CHECK, как при запуске на хосте.
+# Приоритет hh-storage выше расчётных, чтобы планировщик не выбрал хранилище жертвой вытеснения.
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: hh-storage
+value: 1000000
+description: "Хранилище RustFS: выше любых расчётных задач"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: rustfs
+  namespace: hh-storage
+spec:
+  selector:
+    app: rustfs
+  ports:
+  - {name: s3, port: 9000, targetPort: 9000}
+  - {name: console, port: 9001, targetPort: 9001}
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: rustfs
+  namespace: hh-storage
+spec:
+  serviceName: rustfs
+  replicas: 1
+  selector:
+    matchLabels:
+      app: rustfs
+  template:
+    metadata:
+      labels:
+        app: rustfs
+    spec:
+      priorityClassName: hh-storage
+      securityContext:
+        fsGroup: 10001            # пользователь rustfs в образе, чтобы он мог писать на тома
+      containers:
+      - name: rustfs
+        image: rustfs/rustfs:1.0.1
+        imagePullPolicy: IfNotPresent
+        env:
+        - {name: RUSTFS_VOLUMES, value: "/data/disk1 /data/disk2 /data/disk3 /data/disk4"}
+        - {name: RUSTFS_ADDRESS, value: "0.0.0.0:9000"}
+        - {name: RUSTFS_CONSOLE_ENABLE, value: "true"}
+        - {name: RUSTFS_CONSOLE_ADDRESS, value: "0.0.0.0:9001"}
+        - {name: RUSTFS_UNSAFE_BYPASS_DISK_CHECK, value: "true"}
+        - {name: RUSTFS_ACCESS_KEY, valueFrom: {secretKeyRef: {name: s3-credentials, key: S3_ACCESS_KEY}}}
+        - {name: RUSTFS_SECRET_KEY, valueFrom: {secretKeyRef: {name: s3-credentials, key: S3_SECRET_KEY}}}
+        ports:
+        - {containerPort: 9000, name: s3}
+        - {containerPort: 9001, name: console}
+        readinessProbe:
+          tcpSocket: {port: 9000}
+          periodSeconds: 3
+        resources:
+          requests:
+            cpu: "1"
+            memory: 512Mi
+          limits:
+            memory: 2Gi
+        volumeMounts:
+        - {name: disk1, mountPath: /data/disk1}
+        - {name: disk2, mountPath: /data/disk2}
+        - {name: disk3, mountPath: /data/disk3}
+        - {name: disk4, mountPath: /data/disk4}
+        - {name: logs, mountPath: /logs}
+      volumes:
+      - name: logs
+        emptyDir: {}
+  volumeClaimTemplates:
+  - metadata: {name: disk1}
+    spec: {accessModes: [ReadWriteOnce], resources: {requests: {storage: 4Gi}}}
+  - metadata: {name: disk2}
+    spec: {accessModes: [ReadWriteOnce], resources: {requests: {storage: 4Gi}}}
+  - metadata: {name: disk3}
+    spec: {accessModes: [ReadWriteOnce], resources: {requests: {storage: 4Gi}}}
+  - metadata: {name: disk4}
+    spec: {accessModes: [ReadWriteOnce], resources: {requests: {storage: 4Gi}}}

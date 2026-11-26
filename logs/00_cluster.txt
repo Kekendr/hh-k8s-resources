@@ -1,0 +1,34 @@
+Сценарий cluster | 2026-11-26 16:49:18 | журнал logs/00_cluster.txt
+
+> kubectl version
+Client Version: v1.34.1
+Kustomize Version: v5.7.1
+Server Version: v1.34.1
+
+> kubectl get nodes -o wide
+NAME             STATUS   ROLES           AGE   VERSION   INTERNAL-IP    EXTERNAL-IP   OS-IMAGE         KERNEL-VERSION                      CONTAINER-RUNTIME
+docker-desktop   Ready    control-plane   54m   v1.34.1   192.168.65.3   <none>        Docker Desktop   6.18.58.1-microsoft-standard-WSL2   docker://29.1.2
+
+Узел docker-desktop: allocatable cpu=12, memory=16159500Ki; уже заявлено подами: 850m; свободно: 11150m
+
+> kubectl get storageclass
+NAME                 PROVISIONER          RECLAIMPOLICY   VOLUMEBINDINGMODE   ALLOWVOLUMEEXPANSION   AGE
+hostpath (default)   docker.io/hostpath   Delete          Immediate           false                  54m
+
+> kubectl get pods -A
+NAMESPACE     NAME                                     READY   STATUS    RESTARTS      AGE
+kube-system   coredns-66bc5c9577-l56bv                 1/1     Running   0             54m
+kube-system   coredns-66bc5c9577-x7926                 1/1     Running   0             54m
+kube-system   etcd-docker-desktop                      1/1     Running   0             54m
+kube-system   kube-apiserver-docker-desktop            1/1     Running   0             54m
+kube-system   kube-controller-manager-docker-desktop   1/1     Running   0             54m
+kube-system   kube-proxy-s8zl7                         1/1     Running   0             54m
+kube-system   kube-scheduler-docker-desktop            1/1     Running   1 (13m ago)   54m
+kube-system   storage-provisioner                      1/1     Running   0             54m
+kube-system   vpnkit-controller                        1/1     Running   0             54m
+
+> docker image ls hh-skills:1.0
+IMAGE           ID             DISK USAGE   CONTENT SIZE   EXTRA
+hh-skills:1.0   c557c4bfe055        237MB         61.3MB
+
+Сценарий завершён за 1.2 с

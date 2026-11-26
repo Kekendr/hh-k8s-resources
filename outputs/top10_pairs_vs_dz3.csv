@@ -1,0 +1,11 @@
+rank,skill1,skill2,count_k8s,count_dz3,match
+1,postgresql,python,2097,2097,True
+2,python,sql,1988,1988,True
+3,git,python,1790,1790,True
+4,linux,python,1592,1592,True
+5,docker,python,1244,1244,True
+6,django framework,python,915,915,True
+7,git,postgresql,761,761,True
+8,javascript,python,741,741,True
+9,c++,python,734,734,True
+10,postgresql,sql,734,734,True

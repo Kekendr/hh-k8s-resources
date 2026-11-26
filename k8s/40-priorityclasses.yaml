@@ -1,0 +1,15 @@
+# Шаг 3б. Классы приоритета для расчётов. Под с большим value при нехватке ресурсов может
+# вытеснить поды с меньшим (preemptionPolicy по умолчанию PreemptLowerPriority).
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: hh-low
+value: 1000
+description: "Фоновые расчёты: могут быть вытеснены"
+---
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: hh-high
+value: 100000
+description: "Срочные расчёты: вытесняют фоновые"
